@@ -1,0 +1,36 @@
+[35b8:000c][2026-12-29T19:31:16] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/DiagnosticsHub.Packaging.Managed.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\DiagnosticsHub.Packaging.Managed.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/Microsoft.Bcl.AsyncInterfaces.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\Microsoft.Bcl.AsyncInterfaces.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/System.Runtime.CompilerServices.Unsafe.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\System.Runtime.CompilerServices.Unsafe.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/System.IO.Packaging.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\System.IO.Packaging.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/System.Threading.Tasks.Extensions.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\System.Threading.Tasks.Extensions.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/System.Memory.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\System.Memory.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/System.Numerics.Vectors.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\System.Numerics.Vectors.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/Microsoft.DiagnosticsHub.Packaging.InteropEx.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\Microsoft.DiagnosticsHub.Packaging.InteropEx.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/DiagnosticsHub.StandardCollector.Interop.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\DiagnosticsHub.StandardCollector.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/DiagnosticsHub.StandardCollector.Host.Interop.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\DiagnosticsHub.StandardCollector.Host.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/DiagnosticsHub.StandardCollector.Runtime.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\DiagnosticsHub.StandardCollector.Runtime.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/DiagnosticsHub.Packaging.Interop.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\DiagnosticsHub.Packaging.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/VSDiagnostics.exe
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\VSDiagnostics.exe file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/VSDiagnostics.exe.config
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\VSDiagnostics.exe.config file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/amd64/DiagnosticsHub.StandardCollector.Proxy.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\amd64\DiagnosticsHub.StandardCollector.Proxy.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/Collector/x86/DiagnosticsHub.StandardCollector.Proxy.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\Collector\x86\DiagnosticsHub.StandardCollector.Proxy.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:16] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:16] Package executed successfully. Return code: 0

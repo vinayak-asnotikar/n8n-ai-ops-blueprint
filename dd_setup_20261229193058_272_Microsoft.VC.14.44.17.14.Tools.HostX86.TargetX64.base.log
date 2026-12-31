@@ -1,0 +1,100 @@
+[35b8:000c][2026-12-29T19:33:08] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/atlprov.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\atlprov.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/bscmake.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\bscmake.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/cvtres.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\cvtres.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/ifc.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\ifc.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/msobj140.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\msobj140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/mspdb140.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\mspdb140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/mspdbcmf.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\mspdbcmf.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/mspdbcore.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\mspdbcore.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/mspdbsrv.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\mspdbsrv.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/mspdbst.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\mspdbst.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/msvcdis140.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\msvcdis140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/msvcp140.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\msvcp140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/msvcp140_1.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\msvcp140_1.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/msvcp140_2.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\msvcp140_2.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/msvcp140_atomic_wait.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\msvcp140_atomic_wait.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/msvcp140_codecvt_ids.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\msvcp140_codecvt_ids.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/nmake.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\nmake.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/undname.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\undname.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/vcruntime140.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\vcruntime140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/vcruntime140_threads.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\vcruntime140_threads.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/xdcmake.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\xdcmake.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/xdcmake.exe.config
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\xdcmake.exe.config file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/c1.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\c1.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/c1xx.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\c1xx.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/c2.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\c2.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/c2dd.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\c2dd.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/cl.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\cl.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/cl.exe.config
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\cl.exe.config file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/dpcmi.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\dpcmi.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/dumpbin.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\dumpbin.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/editbin.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\editbin.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/lib.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\lib.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/link.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\link.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/link.exe.config
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\link.exe.config file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/Microsoft.Diagnostics.Tracing.EventSource.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\Microsoft.Diagnostics.Tracing.EventSource.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/Microsoft.VisualStudio.RemoteControl.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\Microsoft.VisualStudio.RemoteControl.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/Microsoft.VisualStudio.Telemetry.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\Microsoft.VisualStudio.Telemetry.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/Microsoft.VisualStudio.Utilities.Internal.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\Microsoft.VisualStudio.Utilities.Internal.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/ml64.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\ml64.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/mspft140.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\mspft140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/Newtonsoft.Json.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\Newtonsoft.Json.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/System.Memory.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\System.Memory.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/System.Runtime.CompilerServices.Unsafe.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\System.Runtime.CompilerServices.Unsafe.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/tbbmalloc.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\tbbmalloc.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/vcmeta.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\vcmeta.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/vctip.exe
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\vctip.exe file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/vctip.exe.config
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\vctip.exe.config file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/d3dcompiler_47.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\d3dcompiler_47.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:08] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:08] Package executed successfully. Return code: 0

@@ -1,0 +1,46 @@
+[35b8:000c][2026-12-29T19:31:07] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/cpp.hint
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\cpp.hint file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/dllmain.cpp
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\dllmain.cpp file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/framework.h
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\framework.h file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/project.vcxproj
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\project.vcxproj file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/resource.h
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\resource.h file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/root.cpp
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\root.cpp file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/root.h
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\root.h file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/root.ico
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\root.ico file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/root.rc
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\root.rc file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/small.ico
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\small.ico file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/targetver.h
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\targetver.h file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/WindowsDesktop.VSTDIR
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\WindowsDesktop.VSTDIR file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/WindowsApplication/DesktopApplication.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\WindowsApplication\DesktopApplication.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/WindowsDesktopWizard/WindowsDesktopWizard.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\WindowsDesktopWizard\WindowsDesktopWizard.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/WindowsDLL/WindowsDLL.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\WindowsDLL\WindowsDLL.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/WindowsConsoleApplication/WindowsConsoleApplication.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\WindowsConsoleApplication\WindowsConsoleApplication.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/WindowsDLLExports/WindowsDLLExports.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\WindowsDLLExports\WindowsDLLExports.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/WindowsStaticLib/WindowsStaticLib.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\WindowsStaticLib\WindowsStaticLib.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/WindowsDesktop/Empty/Empty.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\WindowsDesktop\Empty\Empty.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/Other/Makefile/Makefile.vstemplate
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\Other\Makefile\Makefile.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /contents/Common7/IDE/ProjectTemplates/Microsoft.VisualStudio.VC.Templates.Desktop.Project..vstman
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\Microsoft.VisualStudio.VC.Templates.Desktop.Project..vstman file deleted.
+[35b8:000c][2026-12-29T19:31:07] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:07] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:07] Package executed successfully. Return code: 0

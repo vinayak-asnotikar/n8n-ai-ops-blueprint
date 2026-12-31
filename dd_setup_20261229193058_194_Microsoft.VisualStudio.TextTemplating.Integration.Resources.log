@@ -1,0 +1,6 @@
+[35b8:000c][2026-12-29T19:31:27] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:27] Warning: Microsoft.VisualStudio.TextTemplating.Integration.Resources package has no files per the cached manifest.
+[35b8:000c][2026-12-29T19:31:27] Uninstalling ProgId: VisualStudio.tt.[InstanceId]
+[35b8:000c][2026-12-29T19:31:27] Uninstalling file association: .tt
+[35b8:000c][2026-12-29T19:31:27] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:27] Package executed successfully. Return code: 0

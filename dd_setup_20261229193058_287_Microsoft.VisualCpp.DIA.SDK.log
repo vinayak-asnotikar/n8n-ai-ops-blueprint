@@ -1,0 +1,56 @@
+[35b8:000c][2026-12-29T19:33:10] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/bin/msdia140.dll
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\bin\msdia140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/bin/amd64/msdia140.dll
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\bin\amd64\msdia140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/bin/arm/msdia140.dll
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\bin\arm\msdia140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/bin/arm64/msdia140.dll
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\bin\arm64\msdia140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/idl/dia2.idl
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\idl\dia2.idl file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/include/cvconst.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\include\cvconst.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/include/dia2.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\include\dia2.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/include/diacreate.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\include\diacreate.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/lib/diaguids.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\lib\diaguids.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/lib/amd64/diaguids.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\lib\amd64\diaguids.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/lib/arm/diaguids.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\lib\arm\diaguids.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/lib/arm64/diaguids.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\lib\arm64\diaguids.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/Callback.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\Callback.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/DIA2Dump.cpp
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\DIA2Dump.cpp file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/DIA2Dump.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\DIA2Dump.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/DIA2Dump.sln
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\DIA2Dump.sln file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/DIA2Dump.vcxproj
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\DIA2Dump.vcxproj file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/DIA2Dump.vcxproj.filters
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\DIA2Dump.vcxproj.filters file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/makefile
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\makefile file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/PrintSymbol.cpp
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\PrintSymbol.cpp file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/PrintSymbol.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\PrintSymbol.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/regs.cpp
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\regs.cpp file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/regs.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\regs.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/stdafx.cpp
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\stdafx.cpp file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/stdafx.h
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\stdafx.h file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/DIA SDK/Samples/DIA2Dump/Readme.txt
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\DIA SDK\Samples\DIA2Dump\Readme.txt file deleted.
+[35b8:000c][2026-12-29T19:33:10] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Package executed successfully. Return code: 0

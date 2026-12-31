@@ -1,0 +1,14 @@
+[35b8:000c][2026-12-29T19:31:17] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Web.WebView2.Core.dll
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Web.WebView2.Core.dll file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Web.WebView2.Wpf.dll
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Web.WebView2.Wpf.dll file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.ScriptedHost.dll
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.ScriptedHost.dll file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/PrivateAssemblies/ScriptedHost.Blank.html
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\ScriptedHost.Blank.html file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/PrivateAssemblies/plugin.vs.v2.js
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\plugin.vs.v2.js file deleted.
+[35b8:000c][2026-12-29T19:31:17] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:17] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:17] Package executed successfully. Return code: 0

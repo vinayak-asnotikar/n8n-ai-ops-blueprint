@@ -1,0 +1,32 @@
+[35b8:000c][2026-12-29T19:31:28] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/fuzzer/FuzzedDataProvider.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fuzzer\FuzzedDataProvider.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/allocator_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\allocator_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/asan_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\asan_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/common_interface_defs.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\common_interface_defs.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/coverage_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\coverage_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/dfsan_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\dfsan_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/hwasan_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\hwasan_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/linux_syscall_hooks.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\linux_syscall_hooks.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/lsan_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\lsan_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/msan_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\msan_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/netbsd_syscall_hooks.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\netbsd_syscall_hooks.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/scudo_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\scudo_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/tsan_interface.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\tsan_interface.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sanitizer/tsan_interface_atomic.h
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sanitizer\tsan_interface_atomic.h file deleted.
+[35b8:000c][2026-12-29T19:31:28] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:28] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:28] Package executed successfully. Return code: 0

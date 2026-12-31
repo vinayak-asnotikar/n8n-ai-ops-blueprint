@@ -1,0 +1,80 @@
+[35b8:000c][2026-12-29T19:33:10] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcmt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcmt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcmt.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcmt.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcmtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcmtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcmtd.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcmtd.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrt.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrt.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrt1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrt1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrt1.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrt1.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrtd.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrtd.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrtd0.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrtd0.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrtd0.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrtd0.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrtd1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrtd1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libconcrtd1.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libconcrtd1.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmt.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmt.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmt1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmt1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmt1.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmt1.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmtd.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmtd.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmtd0.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmtd0.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmtd0.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmtd0.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmtd1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmtd1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libcpmtd1.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libcpmtd1.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libomp.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libomp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libompd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libompd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libvcruntime.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libvcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libvcruntime.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libvcruntime.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libvcruntimed.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libvcruntimed.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libvcruntimed.amd64.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libvcruntimed.amd64.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcmrt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcmrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcmrtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcmrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcmrt_netcore.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcmrt_netcore.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcmrtd_netcore.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcmrtd_netcore.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/enclave/libcmt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\enclave\libcmt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/enclave/libcmt.amd64.enclave.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\enclave\libcmt.amd64.enclave.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/enclave/libvcruntime.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\enclave\libvcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/enclave/libvcruntime.amd64.enclave.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\enclave\libvcruntime.amd64.enclave.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Package executed successfully. Return code: 0

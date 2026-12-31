@@ -1,0 +1,210 @@
+[35b8:000c][2026-12-29T19:31:16] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/collectionSwimLanesView.html
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\collectionSwimLanesView.html file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/collectionSwimLanesView.manifest.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\collectionSwimLanesView.manifest.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/performanceDebuggerSwimLanesView.html
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\performanceDebuggerSwimLanesView.html file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/performanceDebuggerSwimLanesView.manifest.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\performanceDebuggerSwimLanesView.manifest.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/swimLanesView.html
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\swimLanesView.html file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/swimLanesView.manifest.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\swimLanesView.manifest.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/unsupportedBrowser.html
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\unsupportedBrowser.html file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/unsupportedBrowser.manifest.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\unsupportedBrowser.manifest.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/summaryView.html
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\summaryView.html file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/summaryView.manifest.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\summaryView.manifest.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/DiagnosticsHub.TypeScript.Swimlanes.ScriptResources.resx
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\DiagnosticsHub.TypeScript.Swimlanes.ScriptResources.resx file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/DiagnosticsHub.TypeScript.ScriptResources.resx
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\DiagnosticsHub.TypeScript.ScriptResources.resx file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/graph.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\graph.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/multiLineGraph.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\multiLineGraph.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/processSelectionDropDownControl.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\processSelectionDropDownControl.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/renderer.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\renderer.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/ruler.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\ruler.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/scrollbar.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\scrollbar.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/swimlane.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\swimlane.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/toolbar.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\toolbar.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/toolSelectionDropDownControl.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\toolSelectionDropDownControl.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/unsupportedBrowser.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\unsupportedBrowser.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/view.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\view.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/css/summaryView.css
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\css\summaryView.css file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/customMark1_18x.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\customMark1_18x.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/customMark2_18x.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\customMark2_18x.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/customMark3_18x.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\customMark3_18x.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/customMark4_18x.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\customMark4_18x.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/customMark5_18x.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\customMark5_18x.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_appevent.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_appevent.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_chartselection_clear.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_chartselection_clear.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_chartselection_clear_disabled.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_chartselection_clear_disabled.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_chartzoom_in.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_chartzoom_in.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_chartzoom_in_disabled.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_chartzoom_in_disabled.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_chartzoom_reset.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_chartzoom_reset.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_chartzoom_reset_disabled.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_chartzoom_reset_disabled.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_stopcollection.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_stopcollection.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_stopcollection_disabled.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_stopcollection_disabled.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_usermark.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_usermark.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/i_usermark.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\i_usermark.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/information_blue.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\information_blue.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/itemcollapsedicon.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\itemcollapsedicon.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/itemexpandedicon.png
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\itemexpandedicon.png file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/resetTimelineView_16x.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\resetTimelineView_16x.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/resetTimelineViewDisabled_16x.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\resetTimelineViewDisabled_16x.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/samplingEnabled.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\samplingEnabled.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/samplingDisabled.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\samplingDisabled.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/showOutput_16x.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\showOutput_16x.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/toolsSettings.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\toolsSettings.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/images/process.svg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\images\process.svg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/scripts/diagnosticsHub.js
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\scripts\diagnosticsHub.js file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/scripts/diagnosticsHub-core.js
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\scripts\diagnosticsHub-core.js file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/scripts/diagnosticsHub-loader.js
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\scripts\diagnosticsHub-loader.js file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/scripts/diagnosticsHub-swimlanes.js
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\scripts\diagnosticsHub-swimlanes.js file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/scripts/diagnosticsHub-ui.js
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\scripts\diagnosticsHub-ui.js file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/EdgeWebViews/scripts/diagnosticsHub-summaryView.js
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\EdgeWebViews\scripts\diagnosticsHub-summaryView.js file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/DiagnosticsHub.StandardCollector.Bridge.vsdconfig
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\DiagnosticsHub.StandardCollector.Bridge.vsdconfig file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/DiagnosticsHubColors.pkgdef
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\DiagnosticsHubColors.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/diagsession.ico
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\diagsession.ico file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.Presentation.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.Presentation.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.Runtime.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.Runtime.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.VisualStudio.Package.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.VisualStudio.Package.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.VisualStudio.Package.pkgdef
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.VisualStudio.Package.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.VisualStudio.Package.clientenabledpkg
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.VisualStudio.Package.clientenabledpkg file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.VisualStudio.Package.FeatureFlags.pkgdef
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.VisualStudio.Package.FeatureFlags.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.VisualStudio.Package.vsdconfig
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.VisualStudio.Package.vsdconfig file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/registration.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\registration.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/DiagnosticsHub.DataWarehouse.ServiceModule.pkgdef
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\DiagnosticsHub.DataWarehouse.ServiceModule.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/UserMarks.cs
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\UserMarks.cs file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/UserMarkRange.cs
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\UserMarkRange.cs file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/UserMarks.h
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\UserMarks.h file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/DiagHubTrace.cs
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\DiagHubTrace.cs file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/DiagHubTrace.h
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\DiagHubTrace.h file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/DiagHubTrace.vb
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\DiagHubTrace.vb file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Microsoft.DiagnosticsHub.Benchmarks.CodeLens.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Microsoft.DiagnosticsHub.Benchmarks.CodeLens.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/.vsextension/extension.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\.vsextension\extension.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/.vsextension/string-resources.json
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\.vsextension\string-resources.json file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/x86/DiagnosticsHub.CorProfiler.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\x86\DiagnosticsHub.CorProfiler.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/x86/CallCounter.config
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\x86\CallCounter.config file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/x86/PerfProfiler.config
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\x86\PerfProfiler.config file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/x86/DiagnosticsHub.Packaging.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\x86\DiagnosticsHub.Packaging.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/x86/DiagnosticsHub.StandardCollector.Bridge.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\x86\DiagnosticsHub.StandardCollector.Bridge.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Linux/amd64/DiagnosticsHub.CorProfiler.Linux.so
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Linux\amd64\DiagnosticsHub.CorProfiler.Linux.so file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Manifests/Microsoft-VisualStudio-Performance-DiagnosticsHub.manifest.xml
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Manifests\Microsoft-VisualStudio-Performance-DiagnosticsHub.manifest.xml file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Manifests/DhCorProfilerProvider.manifest.xml
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Manifests\DhCorProfilerProvider.manifest.xml file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Manifests/FileSizeProvider.manifest.xml
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Manifests\FileSizeProvider.manifest.xml file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/Manifests/DiagHubTestProvider.manifest.xml
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\Manifests\DiagHubTestProvider.manifest.xml file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/PerfMarkers/Microsoft.DiagnosticsHub.PerfMarkers.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\PerfMarkers\Microsoft.DiagnosticsHub.PerfMarkers.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/PerfMarkers/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\PerfMarkers\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/Remote Debugger/x86/DiagnosticsHub.StandardCollector.Bridge.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Remote Debugger\x86\DiagnosticsHub.StandardCollector.Bridge.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/Tools/vsdevcmd/ext/diaghub.bat
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\vsdevcmd\ext\diaghub.bat file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Team Tools/DiagnosticsHub/1033/DiagnosticsHubMsg.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\DiagnosticsHub\1033\DiagnosticsHubMsg.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/SDK/CpuSamplingControl.h
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\SDK\CpuSamplingControl.h file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/DiagnosticsHub/SDK/DiagHubControl.h
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\DiagnosticsHub\SDK\DiagHubControl.h file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/DiagnosticsHub.Packaging.Interop.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\DiagnosticsHub.Packaging.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/DiagnosticsHub.StandardCollector.Host.Interop.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\DiagnosticsHub.StandardCollector.Host.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/DiagnosticsHub.Packaging.Managed.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\DiagnosticsHub.Packaging.Managed.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/DiagnosticsHub.DataWarehouseManaged.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\DiagnosticsHub.DataWarehouseManaged.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.DiagnosticsHub.DataWarehouse.Interop.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.DiagnosticsHub.DataWarehouse.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.DiagnosticsHub.Packaging.InteropEx.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.DiagnosticsHub.Packaging.InteropEx.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.DiagnosticsHub.SDK.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.DiagnosticsHub.SDK.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.DiagnosticsHub.VisualStudio.SDK.dll
+[35b8:000c][2026-12-29T19:31:16] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.DiagnosticsHub.VisualStudio.SDK.dll file deleted.
+[35b8:000c][2026-12-29T19:31:16] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:16] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:16] Package executed successfully. Return code: 0

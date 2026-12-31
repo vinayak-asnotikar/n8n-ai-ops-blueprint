@@ -1,0 +1,10 @@
+[35b8:000c][2026-12-29T19:33:07] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:07] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/pgocvt.exe
+[35b8:000c][2026-12-29T19:33:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x86\pgocvt.exe file deleted.
+[35b8:000c][2026-12-29T19:33:07] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/pgodb140.dll
+[35b8:000c][2026-12-29T19:33:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x86\pgodb140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:07] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/pgomgr.exe
+[35b8:000c][2026-12-29T19:33:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x86\pgomgr.exe file deleted.
+[35b8:000c][2026-12-29T19:33:07] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:07] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:07] Package executed successfully. Return code: 0

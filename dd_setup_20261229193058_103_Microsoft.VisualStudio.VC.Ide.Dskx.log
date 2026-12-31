@@ -1,0 +1,18 @@
+[35b8:000c][2026-12-29T19:31:21] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/VC/VC_Pkg_Pro_Registration.pkgdef
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\VC\VC_Pkg_Pro_Registration.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/Tools/spyxx_amd64.chm
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\spyxx_amd64.chm file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/Tools/spyxx_amd64.exe
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\spyxx_amd64.exe file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/Tools/spyxxhk_amd64.dll
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\spyxxhk_amd64.dll file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/Tools/spyxx.chm
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\spyxx.chm file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/Tools/spyxx.exe
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\spyxx.exe file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/Tools/spyxxhk.dll
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\spyxxhk.dll file deleted.
+[35b8:000c][2026-12-29T19:31:21] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:21] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:21] Package executed successfully. Return code: 0

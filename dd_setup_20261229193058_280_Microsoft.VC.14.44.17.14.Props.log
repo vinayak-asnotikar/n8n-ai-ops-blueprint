@@ -1,0 +1,10 @@
+[35b8:000c][2026-12-29T19:33:10] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/Auxiliary/Microsoft.VC.Paths.props
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\Auxiliary\Microsoft.VC.Paths.props file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/Auxiliary/Microsoft.VC.Internal.CL.Features.props
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\Auxiliary\Microsoft.VC.Internal.CL.Features.props file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/Auxiliary/Microsoft.VC.Internal.Link.Features.props
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\Auxiliary\Microsoft.VC.Internal.Link.Features.props file deleted.
+[35b8:000c][2026-12-29T19:33:10] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Package executed successfully. Return code: 0

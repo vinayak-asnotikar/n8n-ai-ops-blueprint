@@ -1,0 +1,6 @@
+[35b8:000c][2026-12-29T19:33:15] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:15] Processing file /Contents/Common7/Tools/vsdevcmd/core/winsdk.bat
+[35b8:000c][2026-12-29T19:33:15] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\vsdevcmd\core\winsdk.bat file deleted.
+[35b8:000c][2026-12-29T19:33:15] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:15] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:15] Package executed successfully. Return code: 0

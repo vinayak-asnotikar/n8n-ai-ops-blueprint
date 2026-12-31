@@ -1,0 +1,82 @@
+[35b8:000c][2026-12-29T19:31:28] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/asan_ignorelist.txt
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\asan_ignorelist.txt file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/clang_rt.asan_dbg_dynamic-x86_64.dll
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\clang_rt.asan_dbg_dynamic-x86_64.dll file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/clang_rt.asan_dbg_dynamic-x86_64.pdb
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\clang_rt.asan_dbg_dynamic-x86_64.pdb file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/clang_rt.asan_dynamic-x86_64.dll
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\clang_rt.asan_dynamic-x86_64.dll file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/clang_rt.asan_dynamic-x86_64.pdb
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\clang_rt.asan_dynamic-x86_64.pdb file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx86/x64/llvm-symbolizer.exe
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx86\x64\llvm-symbolizer.exe file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/asan_ignorelist.txt
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\asan_ignorelist.txt file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/clang_rt.asan_dbg_dynamic-x86_64.dll
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\clang_rt.asan_dbg_dynamic-x86_64.dll file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/clang_rt.asan_dbg_dynamic-x86_64.pdb
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\clang_rt.asan_dbg_dynamic-x86_64.pdb file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/clang_rt.asan_dynamic-x86_64.dll
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\clang_rt.asan_dynamic-x86_64.dll file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/clang_rt.asan_dynamic-x86_64.pdb
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\clang_rt.asan_dynamic-x86_64.pdb file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/llvm-symbolizer.exe
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\llvm-symbolizer.exe file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.asan_dbg_dynamic-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.asan_dbg_dynamic-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.asan_dynamic-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.asan_dynamic-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.asan_dynamic_runtime_thunk-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.asan_dynamic_runtime_thunk-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.asan_static_runtime_thunk-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.asan_static_runtime_thunk-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.builtins-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.builtins-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_MD-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_MD-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_MDd-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_MDd-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_MT-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_MT-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_MTd-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_MTd-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_no_main_MD-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_no_main_MD-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_no_main_MDd-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_no_main_MDd-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_no_main_MT-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_no_main_MT-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.fuzzer_no_main_MTd-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.fuzzer_no_main_MTd-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.profile-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.profile-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.stats-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.stats-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.stats_client-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.stats_client-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.ubsan_standalone-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.ubsan_standalone-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/clang_rt.ubsan_standalone_cxx-x86_64.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\clang_rt.ubsan_standalone_cxx-x86_64.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libsancov.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libsancov.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libsancovd.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libsancovd.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libvcasan.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libvcasan.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/libvcasand.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\libvcasand.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/sancov.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\sancov.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/sancovd.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\sancovd.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/stl_asan.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\stl_asan.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcasan.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcasan.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcasand.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcasand.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:28] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:28] Package executed successfully. Return code: 0

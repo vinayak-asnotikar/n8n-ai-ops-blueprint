@@ -1,0 +1,8 @@
+[35b8:000c][2026-12-29T19:33:12] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/Common7/Tools/vsdevcmd/ext/vcvars.bat
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\vsdevcmd\ext\vcvars.bat file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/Common7/Tools/vsdevcmd/ext/vcvars/vcvars140.bat
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\vsdevcmd\ext\vcvars\vcvars140.bat file deleted.
+[35b8:000c][2026-12-29T19:33:12] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:12] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:12] Package executed successfully. Return code: 0

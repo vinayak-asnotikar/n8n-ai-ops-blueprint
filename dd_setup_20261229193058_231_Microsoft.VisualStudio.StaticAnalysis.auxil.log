@@ -1,0 +1,112 @@
+[35b8:000c][2026-12-29T19:33:06] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Msbuild/Microsoft/VC/v160/fxcop.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v160\fxcop.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Msbuild/Microsoft/VC/v160/Microsoft.CodeAnalysis.props
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v160\Microsoft.CodeAnalysis.props file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Msbuild/Microsoft/VC/v170/fxcop.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\fxcop.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Msbuild/Microsoft/VC/v170/Microsoft.CodeAnalysis.props
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\Microsoft.CodeAnalysis.props file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/ManagedSourceCodeAnalysis.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\ManagedSourceCodeAnalysis.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/NativeCodeAnalysis.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\NativeCodeAnalysis.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/StanPolicy.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\StanPolicy.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/PlugIns/ManagedCodeAnalysis.caplugin
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\PlugIns\ManagedCodeAnalysis.caplugin file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/PlugIns/ManagedSourceCodeAnalysis.caplugin
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\PlugIns\ManagedSourceCodeAnalysis.caplugin file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/PlugIns/NativeCodeAnalysis.caplugin
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\PlugIns\NativeCodeAnalysis.caplugin file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/AllRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\AllRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/BasicCorrectnessRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\BasicCorrectnessRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/BasicDesignGuidelineRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\BasicDesignGuidelineRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/ExtendedCorrectnessRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\ExtendedCorrectnessRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/ExtendedDesignGuidelineRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\ExtendedDesignGuidelineRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/GlobalizationRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\GlobalizationRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/ManagedMinimumRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\ManagedMinimumRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/Microsoft.VisualStudio.CodeAnalysis.RuleSets.Strings.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\Microsoft.VisualStudio.CodeAnalysis.RuleSets.Strings.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/MinimumRecommendedRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\MinimumRecommendedRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/MixedMinimumRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\MixedMinimumRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/MixedRecommendedRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\MixedRecommendedRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/NativeMinimumRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\NativeMinimumRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/NativeRecommendedRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\NativeRecommendedRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/SecurityRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\SecurityRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckArithmeticRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckArithmeticRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckBoundsRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckBoundsRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckClassRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckClassRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckConstRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckConstRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckConcurrencyRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckConcurrencyRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckDeclRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckDeclRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckEnumRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckEnumRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckExperimentalRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckExperimentalRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckFuncRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckFuncRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckGslRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckGslRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckLifetimeRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckLifetimeRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckOwnerPointerRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckOwnerPointerRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckRawPointerRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckRawPointerRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckSharedPointerRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckSharedPointerRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckStlRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckStlRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckStyleRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckStyleRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckTypeRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckTypeRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppCoreCheckUniquePointerRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppCoreCheckUniquePointerRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/ConcurrencyCheckRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\ConcurrencyCheckRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/ConcurrencyRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\ConcurrencyRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Rule Sets/CppExperimentalLeapYearRules.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Rule Sets\CppExperimentalLeapYearRules.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Schemas/CustomDictionary.xsd
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Schemas\CustomDictionary.xsd file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Schemas/AnalysisResult.xsd
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Schemas\AnalysisResult.xsd file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Schemas/CAPlugIn.xsd
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Schemas\CAPlugIn.xsd file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/Schemas/RuleSet.xsd
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\Schemas\RuleSet.xsd file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/MSBuild/Microsoft/VisualStudio/v17.0/CodeAnalysis/Microsoft.CodeAnalysis.Targets
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VisualStudio\v17.0\CodeAnalysis\Microsoft.CodeAnalysis.Targets file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/MSBuild/Microsoft/VisualStudio/v17.0/CodeAnalysis/fxcoptask.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VisualStudio\v17.0\CodeAnalysis\fxcoptask.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/MSBuild/Microsoft/VisualStudio/v17.0/CodeAnalysis/Microsoft.VisualStudio.CodeAnalysis.Sdk.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VisualStudio\v17.0\CodeAnalysis\Microsoft.VisualStudio.CodeAnalysis.Sdk.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/MSBuild/Microsoft/VisualStudio/v17.0/CodeAnalysis/Microsoft.VisualStudio.CodeAnalysis.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VisualStudio\v17.0\CodeAnalysis\Microsoft.VisualStudio.CodeAnalysis.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:06] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:06] Package executed successfully. Return code: 0

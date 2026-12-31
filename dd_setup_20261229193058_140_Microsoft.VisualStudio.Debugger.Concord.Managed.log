@@ -1,0 +1,24 @@
+[35b8:000c][2026-12-29T19:31:23] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/Debugger/CoreCLRDebugEngine.pkgdef
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\Debugger\CoreCLRDebugEngine.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/Debugger/DotNetDebugger.pkgdef
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\Debugger\DotNetDebugger.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/CommonExtensions/Platform/Debugger/MonoDebugEngine.pkgdef
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Platform\Debugger\MonoDebugEngine.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/PrivateAssemblies/ClrCustomVisualizerVSHost.dll
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\ClrCustomVisualizerVSHost.dll file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.Debugger.Metadata.dll
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.Debugger.Metadata.dll file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.vil.dll
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.vil.dll file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.vil.host.dll
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.vil.host.dll file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/PrivateAssemblies/Runtime/Microsoft.VisualStudio.Debugger.Runtime.NetCoreApp.dll
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Runtime\Microsoft.VisualStudio.Debugger.Runtime.NetCoreApp.dll file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/PrivateAssemblies/Runtime/Microsoft.VisualStudio.Debugger.Runtime.Desktop.dll
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Runtime\Microsoft.VisualStudio.Debugger.Runtime.Desktop.dll file deleted.
+[35b8:000c][2026-12-29T19:31:23] Processing file /Contents/Common7/IDE/PrivateAssemblies/Runtime/Microsoft.VisualStudio.Debugger.Runtime.Impl.dll
+[35b8:000c][2026-12-29T19:31:23] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Runtime\Microsoft.VisualStudio.Debugger.Runtime.Impl.dll file deleted.
+[35b8:000c][2026-12-29T19:31:23] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:23] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:23] Package executed successfully. Return code: 0

@@ -1,0 +1,30 @@
+[35b8:000c][2026-12-29T19:31:08] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/ClientDiagnostics/default.natjmc
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\ClientDiagnostics\default.natjmc file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/ClientDiagnostics/ClientDiagnostics.pkgdef
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\ClientDiagnostics\ClientDiagnostics.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/ClientDiagnostics/CommonColors.pkgdef
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\ClientDiagnostics\CommonColors.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/ClientDiagnostics/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\ClientDiagnostics\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/ClientDiagnostics/Microsoft.VisualStudio.ClientDiagnostics.Common.dll
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\ClientDiagnostics\Microsoft.VisualStudio.ClientDiagnostics.Common.dll file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/ClientDiagnostics/Microsoft.VisualStudio.ClientDiagnostics.dll
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\ClientDiagnostics\Microsoft.VisualStudio.ClientDiagnostics.dll file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/VC/Auxiliary/VS/include/VSCustomNativeHeapEtwProvider.h
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\include\VSCustomNativeHeapEtwProvider.h file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/VC/Auxiliary/VS/lib/x86/VSCustomNativeHeapEtwProvider.lib
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\lib\x86\VSCustomNativeHeapEtwProvider.lib file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/VC/Auxiliary/VS/lib/x64/VSCustomNativeHeapEtwProvider.lib
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\lib\x64\VSCustomNativeHeapEtwProvider.lib file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/VC/Auxiliary/VS/lib/arm/VSCustomNativeHeapEtwProvider.lib
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\lib\arm\VSCustomNativeHeapEtwProvider.lib file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/VC/Auxiliary/VS/lib/onecore/x86/VSCustomNativeHeapEtwProvider.lib
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\lib\onecore\x86\VSCustomNativeHeapEtwProvider.lib file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/VC/Auxiliary/VS/lib/onecore/x64/VSCustomNativeHeapEtwProvider.lib
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\lib\onecore\x64\VSCustomNativeHeapEtwProvider.lib file deleted.
+[35b8:000c][2026-12-29T19:31:08] Processing file /Contents/VC/Auxiliary/VS/lib/onecore/arm/VSCustomNativeHeapEtwProvider.lib
+[35b8:000c][2026-12-29T19:31:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\VS\lib\onecore\arm\VSCustomNativeHeapEtwProvider.lib file deleted.
+[35b8:000c][2026-12-29T19:31:08] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:08] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:08] Package executed successfully. Return code: 0

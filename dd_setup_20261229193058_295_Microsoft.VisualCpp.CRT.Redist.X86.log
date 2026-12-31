@@ -1,0 +1,10 @@
+[35b8:000c][2026-12-29T19:33:11] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:11] Processing file /Contents/SDK/Bootstrapper/Packages/vcredist_x86/product.xml
+[35b8:000c][2026-12-29T19:33:11] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\SDK\Bootstrapper\Packages\vcredist_x86\product.xml file deleted.
+[35b8:000c][2026-12-29T19:33:11] Processing file /Contents/VC/Redist/MSVC/14.44.35112/vc_redist.x86.exe
+[35b8:000c][2026-12-29T19:33:11] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Redist\MSVC\14.44.35112\vc_redist.x86.exe file deleted.
+[35b8:000c][2026-12-29T19:33:11] Processing file /Contents/VC/Redist/MSVC/v143/vc_redist.x86.exe
+[35b8:000c][2026-12-29T19:33:11] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Redist\MSVC\v143\vc_redist.x86.exe file deleted.
+[35b8:000c][2026-12-29T19:33:11] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:11] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:11] Package executed successfully. Return code: 0

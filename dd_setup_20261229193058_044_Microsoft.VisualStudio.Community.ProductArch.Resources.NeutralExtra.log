@@ -1,0 +1,350 @@
+[35b8:000c][2026-12-29T19:31:09] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:09] Processing file /Contents/Licenses/1033/SQLServerExpress_Sql2016.rtf
+[35b8:000c][2026-12-29T19:31:09] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Licenses\1033\SQLServerExpress_Sql2016.rtf file deleted.
+[35b8:000c][2026-12-29T19:31:09] Processing file /Contents/Licenses/1033/SQLServerLocalDB_Sql2016.rtf
+[35b8:000c][2026-12-29T19:31:09] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Licenses\1033\SQLServerLocalDB_Sql2016.rtf file deleted.
+[35b8:000c][2026-12-29T19:31:09] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:09] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.config.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cs.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.csproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.datasource.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.disco.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.dtd.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hta.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.htm.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.html.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.itrace.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.jsproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.natvis.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.props.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.resw.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.resx.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.ruleset.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.sdl.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.settings.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.sitemap.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.snippet.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.snk.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.targets.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.user.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vb.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vbproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.asm.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.bsc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.c.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cod.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cpp.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cppm.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.csh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cshader.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cxx.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.def.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.dsh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.dshader.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.exp.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vcxproj.filters.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.fx.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.gsh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.gshader.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.h.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hlsl.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hlsli.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hpp.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hsh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hshader.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.hxx.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.i.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.idb.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.idl.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.ilk.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.inc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.inl.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.ipp.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.ixx.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.lib.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.lic.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.lst.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.map.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.ncb.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.obj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.odh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.odl.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.pch.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.pdb.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.psh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.pshader.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.rgs.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.s.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.sbr.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.srf.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.tlh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.tli.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vsh.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vshader.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vsz.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.Launcher.androidproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.androidproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.mak.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.mk.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.Launcher.vcproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vcproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.Launcher.vcxproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vcxproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.Launcher.vcxitems.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vcxitems.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vsprops.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.bmp.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.cur.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.ico.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.mfcribbon-ms.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.pal.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.rc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.rc2.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.rct.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.res.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vspscc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vsscc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vssettings.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vssscc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.vstemplate.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.wsdl.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.wsf.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.xdr.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.xml.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.xsc.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.xsd.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.xsl.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.xslt.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling ProgId: VisualStudio.xss.[InstanceId]
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .config
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cs
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .csproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .datasource
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .disco
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .dtd
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hta
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .htm
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .html
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .itrace
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .jsproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .natvis
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .props
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .resw
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .resx
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .ruleset
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .sdl
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .settings
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .sitemap
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .snippet
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .snk
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .targets
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .user
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vb
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vbproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .asm
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .bsc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .c
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cod
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cpp
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .csh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cshader
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cxx
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .def
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .dsh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .dshader
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .exp
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .filters
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .fx
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .gsh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .gshader
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .h
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hlsl
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hlsli
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hpp
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hsh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hshader
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .hxx
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .i
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .idb
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .idl
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .ilk
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .inc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .inl
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .lib
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .lic
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .lst
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .map
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .ncb
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .obj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .odh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .odl
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .pch
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .pdb
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .psh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .pshader
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .rgs
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .s
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .sbr
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .srf
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .tlh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .tli
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vsh
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vshader
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vsz
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .ipp
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .ixx
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cppm
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .androidproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .androidproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .mak
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .mk
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vcproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vcproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vcxproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vcxproj
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vcxitems
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vcxitems
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vsprops
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .bmp
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .cur
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .ico
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .mfcribbon-ms
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .pal
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .rc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .rc2
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .rct
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .res
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vspscc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vsscc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vssettings
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vssscc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .vstemplate
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .wsdl
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .wsf
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .xdr
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .xml
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .xsc
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .xsd
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .xsl
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .xslt
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Uninstalling file association: .xss
+[35b8:000c][2026-12-29T19:31:09] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:09] Package executed successfully. Return code: 0

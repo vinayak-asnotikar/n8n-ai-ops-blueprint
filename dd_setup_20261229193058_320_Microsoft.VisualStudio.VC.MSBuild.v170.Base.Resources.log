@@ -1,0 +1,106 @@
+[35b8:000c][2026-12-29T19:33:13] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/alink.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\alink.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/AppHostDebugger_Local.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\AppHostDebugger_Local.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/AppHostDebugger_Remote.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\AppHostDebugger_Remote.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/bscmake.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\bscmake.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/build_events.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\build_events.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/cl.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\cl.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/cl_nmake.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\cl_nmake.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/clang.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\clang.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/clangtidy.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\clangtidy.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/code_analysis.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\code_analysis.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/copy_file.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\copy_file.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/custom_build_step.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\custom_build_step.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/custom_build_tool.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\custom_build_tool.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/debugger_general.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\debugger_general.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/debugger_local_windows.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\debugger_local_windows.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/debugger_remote_windows.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\debugger_remote_windows.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/debugger_web_browser.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\debugger_web_browser.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/debugger_web_service.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\debugger_web_service.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/directories.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\directories.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/envvars.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\envvars.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/folder.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\folder.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/fxc.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\fxc.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_advanced.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_advanced.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_advanced_arm64x.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_advanced_arm64x.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_advanced_hostarm64.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_advanced_hostarm64.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_advanced_netcore.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_advanced_netcore.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_appcontainerapplication.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_appcontainerapplication.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_file.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_file.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_makefile.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_makefile.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_makefile_ps.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_makefile_ps.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_ps.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_ps.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/general_uwp_arm64x.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\general_uwp_arm64x.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/isense_general.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\isense_general.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/lib.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\lib.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/link.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\link.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/midl.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\midl.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/mt.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\mt.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/nmake.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\nmake.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/ProjectItemsSchema.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\ProjectItemsSchema.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/rc.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\rc.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/resgen.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\resgen.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/unity_cl_extension.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\unity_cl_extension.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/usermacros.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\usermacros.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/xaml.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\xaml.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/xdcmake.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\xdcmake.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/xp_AppHostDebugger_Local.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\xp_AppHostDebugger_Local.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/1033/xsd.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\1033\xsd.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/BuildCustomizations/1033/ImageContentTask.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\BuildCustomizations\1033\ImageContentTask.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/BuildCustomizations/1033/MeshContentTask.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\BuildCustomizations\1033\MeshContentTask.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Processing file /Contents/Msbuild/Microsoft/VC/v170/BuildCustomizations/1033/ShaderGraphContentTask.xml
+[35b8:000c][2026-12-29T19:33:13] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v170\BuildCustomizations\1033\ShaderGraphContentTask.xml file deleted.
+[35b8:000c][2026-12-29T19:33:13] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:13] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:13] Package executed successfully. Return code: 0

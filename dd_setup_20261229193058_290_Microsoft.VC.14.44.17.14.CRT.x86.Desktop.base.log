@@ -1,0 +1,112 @@
+[35b8:000c][2026-12-29T19:33:10] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcmt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcmt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcmt.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcmt.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcmtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcmtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcmtd.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcmtd.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrt.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrt.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrt1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrt1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrt1.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrt1.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrtd.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrtd.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrtd0.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrtd0.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrtd0.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrtd0.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrtd1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrtd1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libconcrtd1.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libconcrtd1.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmt.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmt.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmt1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmt1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmt1.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmt1.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmtd.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmtd.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmtd0.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmtd0.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmtd0.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmtd0.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmtd1.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmtd1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libcpmtd1.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libcpmtd1.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libvcruntime.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libvcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libvcruntime.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libvcruntime.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libvcruntimed.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libvcruntimed.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libvcruntimed.i386.pdb
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libvcruntimed.i386.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libomp.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libomp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libompd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libompd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/msvcmrt.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\msvcmrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/msvcmrtd.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\msvcmrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/msvcmrt_netcore.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\msvcmrt_netcore.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/msvcmrtd_netcore.lib
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\msvcmrtd_netcore.lib file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.asan_dynamic-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.asan_dynamic-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.asan_dynamic_runtime_thunk-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.asan_dynamic_runtime_thunk-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.asan_static_runtime_thunk-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.asan_static_runtime_thunk-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.builtins-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.builtins-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_MD-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_MD-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_MDd-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_MDd-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_MT-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_MT-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_MTd-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_MTd-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_no_main_MD-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_no_main_MD-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_no_main_MDd-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_no_main_MDd-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_no_main_MT-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_no_main_MT-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.fuzzer_no_main_MTd-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.fuzzer_no_main_MTd-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.profile-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.profile-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.stats-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.stats-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.stats_client-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.stats_client-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.ubsan_standalone-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.ubsan_standalone-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/clang_rt.ubsan_standalone_cxx-i386.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\clang_rt.ubsan_standalone_cxx-i386.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/libsancov.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\libsancov.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/stl_asan.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\stl_asan.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/vcasan.lib
+[35b8:000c][2026-12-29T19:33:10] 'C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\vcasan.lib' file is already deleted.
+[35b8:000c][2026-12-29T19:33:10] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Package executed successfully. Return code: 0

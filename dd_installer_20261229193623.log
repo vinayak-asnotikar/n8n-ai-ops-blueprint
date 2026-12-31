@@ -1,0 +1,78 @@
+[2d90:0001][2026-12-29T19:36:23] Saving the current locale (en-US) to user.json.
+[2d90:0001][2026-12-29T19:36:23] Setting the telemetry services
+[2d90:0004][2026-12-29T19:36:23] Creating a new telemetry service.
+[2d90:0001][2026-12-29T19:36:23] Visual Studio Installer Version: 4.0.2153
+[2d90:0001][2026-12-29T19:36:23] Raw Command line: "C:\Program Files (x86)\Microsoft Visual Studio\Installer\setup.exe" /uninstall
+[2d90:0001][2026-12-29T19:36:23] Parsed command line options: 
+[2d90:0001][2026-12-29T19:36:24] Using registry value of (0) to theme installer.
+[2d90:0001][2026-12-29T19:36:24] Getting singleton lock. Mutex name: DevdivInstallerUI
+[2d90:0001][2026-12-29T19:36:24] Getting singleton lock succeed.
+[2d90:0004][2026-12-29T19:36:24] Telemetry session ID: b072d095-f9a6-4483-b82e-74d14169b709
+[2d90:0003][2026-12-29T19:36:24] Creating new ExperimentationService
+[2d90:0003][2026-12-29T19:36:24] Telemetry property VS.ABExp.Flights : lazytoolboxinit;fwlargebuffer;refactoring;spmoretempsbtn1;asloff;keybindgoldbarext;asynccsproj;vsfricheditor;completionapi;4f604693:30775293
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.source : WPF
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.locale : en-US
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.installerversion : 4.0.2153.56108
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.startmethod : direct
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.activityid : 499788b2-7420-4f00-84d1-a0535850c5e5
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.campaign : 
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.passive : False
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.quiet : False
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.processtype : ui
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.iselevated : True
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.issystem : False
+[2d90:0004][2026-12-29T19:36:24] Telemetry property vs.willow.isadmin : True
+[2d90:0001][2026-12-29T19:36:24] Monitor center position: 960, 540
+[2d90:0001][2026-12-29T19:36:24] Showing the window.
+[2d90:0001][2026-12-29T19:36:24] Navigation requested from ApplicationViewModel to UninstallDialogViewModel
+[2d90:000f][2026-12-29T19:36:26] Uri 'https://go.microsoft.com/fwlink/?linkid=857708' redirected to 'https://sendvsfeedback2.azurewebsites.net/api'
+[2d90:0001][2026-12-29T19:36:30] Telemetry property VS.SetupEngine.ChannelUpdateDisabled : False
+[2d90:0001][2026-12-29T19:36:30] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:30] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:30] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:30] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:30] Telemetry property vs.setup.WorkloadOverrides.DidReceiveOverride : False
+[2d90:0001][2026-12-29T19:36:30] Telemetry property vs.setup.WorkloadOverrides.RuleId : None
+[2d90:0001][2026-12-29T19:36:40] Navigation requested from UninstallDialogViewModel to UninstallingInstallerProgressViewModel
+[2d90:0012][2026-12-29T19:36:40] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0012][2026-12-29T19:36:40] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0012][2026-12-29T19:36:40] Authenticode verification returned 0x00000000 for path: C:\Program Files (x86)\Microsoft Visual Studio\Installer\setup.exe.
+[2d90:0007][2026-12-29T19:36:41] Shutting down the application with exit code 0
+[2d90:0001][2026-12-29T19:36:41] Releasing singleton lock.
+[2d90:0001][2026-12-29T19:36:41] Releasing singleton lock succeed.
+[2d90:0001][2026-12-29T19:36:41] Releasing singleton lock.
+[2d90:0001][2026-12-29T19:36:41] Singleton lock does not exist. Releasing singleton lock skipped.
+[2d90:0001][2026-12-29T19:36:41] Telemetry property VS.SetupEngine.ChannelUpdateDisabled : False
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:41] ManifestVerifier Result: Success
+[2d90:0001][2026-12-29T19:36:41] Closing the installer with exit code 0
+[2d90:0001][2026-12-29T19:36:41] Exit Code: 0
+[2d90:0001][2026-12-29T19:36:41] Cleared previous session ID.
+[2d90:0001][2026-12-29T19:36:42] ManifestVerifier Result: Success
+[2d90:0001][2026-12-29T19:36:42] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:42] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:42] Warning: Setup expects one or more channel manifest in the repository.
+[2d90:0001][2026-12-29T19:36:42] ManifestVerifier Result: Success

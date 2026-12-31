@@ -1,0 +1,20 @@
+[35b8:000c][2026-12-29T19:31:22] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/tbbmalloc.dll
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\tbbmalloc.dll file deleted.
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/msobj140.dll
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\msobj140.dll file deleted.
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/VC/Debugger/x86/msobj140.dll
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\VC\Debugger\x86\msobj140.dll file deleted.
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/VC/Debugger/x86/tbbmalloc.dll
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\VC\Debugger\x86\tbbmalloc.dll file deleted.
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/VC/Debugger/x64/msobj140.dll
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\VC\Debugger\x64\msobj140.dll file deleted.
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/VC/Debugger/x64/tbbmalloc.dll
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\VC\Debugger\x64\tbbmalloc.dll file deleted.
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/VC/vcpackages/vcmeta.dll
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\vcpackages\vcmeta.dll file deleted.
+[35b8:000c][2026-12-29T19:31:22] Processing file /Contents/Common7/IDE/VC/Profile/VC.vssettings
+[35b8:000c][2026-12-29T19:31:22] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Profile\VC.vssettings file deleted.
+[35b8:000c][2026-12-29T19:31:22] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:22] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:22] Package executed successfully. Return code: 0

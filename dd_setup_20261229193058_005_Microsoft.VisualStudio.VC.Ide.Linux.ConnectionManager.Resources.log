@@ -1,0 +1,28 @@
+[35b8:000c][2026-12-29T19:31:06] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Linux/Linux/en/Microsoft.VisualStudio.Linux.ConnectionManager.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Linux\Linux\en\Microsoft.VisualStudio.Linux.ConnectionManager.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/en/ConnectionManager.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Linux\bin\ConnectionManagerExe\en\ConnectionManager.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/en/liblinux.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Linux\bin\ConnectionManagerExe\en\liblinux.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/en/liblinux.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\en\liblinux.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/en/liblinux.IO.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\en\liblinux.IO.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/en/liblinux.Local.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\en\liblinux.Local.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/MSBuild/Microsoft/VC/v160/Application Type/Linux/1.0/en/liblinux.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v160\Application Type\Linux\1.0\en\liblinux.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/MSBuild/Microsoft/VC/v160/Application Type/Linux/1.0/en/liblinux.IO.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v160\Application Type\Linux\1.0\en\liblinux.IO.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/MSBuild/Microsoft/VC/v160/Application Type/Linux/1.0/en/liblinux.Local.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v160\Application Type\Linux\1.0\en\liblinux.Local.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/MSBuild/Microsoft/VC/v170/Application Type/Linux/1.0/en/liblinux.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v170\Application Type\Linux\1.0\en\liblinux.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/MSBuild/Microsoft/VC/v170/Application Type/Linux/1.0/en/liblinux.IO.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v170\Application Type\Linux\1.0\en\liblinux.IO.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/MSBuild/Microsoft/VC/v170/Application Type/Linux/1.0/en/liblinux.Local.resources.dll
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\MSBuild\Microsoft\VC\v170\Application Type\Linux\1.0\en\liblinux.Local.resources.dll file deleted.
+[35b8:000c][2026-12-29T19:31:06] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:06] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:06] Package executed successfully. Return code: 0

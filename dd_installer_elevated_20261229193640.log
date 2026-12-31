@@ -1,0 +1,37 @@
+[348c:0001][2026-12-29T19:36:40] Setting the locale to en-US.
+[348c:0001][2026-12-29T19:36:40] Saving the current locale (en-US) to user.json.
+[348c:0001][2026-12-29T19:36:40] Setting the telemetry services
+[348c:0004][2026-12-29T19:36:40] Creating a new telemetry service based on the previously serialized session.
+[348c:0001][2026-12-29T19:36:40] Visual Studio Installer Version: 4.0.2153
+[348c:0001][2026-12-29T19:36:40] Raw Command line: "C:\Program Files (x86)\Microsoft Visual Studio\Installer\setup.exe" elevate --activityId 499788b2-7420-4f00-84d1-a0535850c5e5 --handle 1901920 --locale en-US --pid 11664 --pipeName 32f2bb26bccf476ca165e45c4787eadc --serializedSession "{\"TelemetryLevel\":null,\"IsOptedIn\":true,\"HostName\":\"Default\",\"AppInsightsInstrumentationKey\":\"f144292e-e3b2-4011-ac90-20e5c03fbce5\",\"AsimovInstrumentationKey\":\"AIF-312cbd79-9dbb-4c48-a7da-3cc2a931cb70\",\"CollectorApiKey\":\"f3e86b4023cc43f0be495508d51f588a-f70d0e59-0fb0-4473-9f19-b4024cc340be-7296\",\"AppId\":1000,\"UserId\":\"2ef8378e-3497-4357-ab8d-5c23776feb89\",\"Id\":\"b072d095-f9a6-4483-b82e-74d14169b709\",\"ProcessStartTime\":639341589837357052,\"SkuName\":null,\"VSExeVersion\":null,\"BucketFiltersToEnableWatsonForFaults\":[{\"AdditionalProperties\":[],\"Id\":\"a02930d9-c607-41c3-8698-0fd9196735a5\",\"WatsonEventType\":\"VisualStudioNonFatalErrors2\",\"BucketParameterFilters\":[null,null,\"(?i)vs\\.setup.*\",null,null,null,null,null,null,null]},{\"AdditionalProperties\":[],\"Id\":\"64a13603-6d89-42e4-a299-13f77e5ad306\",\"WatsonEventType\":\"VisualStudioNonFatalErrors2\",\"BucketParameterFilters\":[null,null,\"(?i)vs\\.willow.*\",null,null,null,null,null,null,null]}],\"BucketFiltersToAddDumpsToFaults\":[]}"
+[348c:0001][2026-12-29T19:36:40] Parsed command line options: elevate --activityId 499788b2-7420-4f00-84d1-a0535850c5e5 --handle 1901920 --locale en-US --pid 11664 --pipeName 32f2bb26bccf476ca165e45c4787eadc --serializedSession "{\"TelemetryLevel\":null,\"IsOptedIn\":true,\"HostName\":\"Default\",\"AppInsightsInstrumentationKey\":\"f144292e-e3b2-4011-ac90-20e5c03fbce5\",\"AsimovInstrumentationKey\":\"AIF-312cbd79-9dbb-4c48-a7da-3cc2a931cb70\",\"CollectorApiKey\":\"f3e86b4023cc43f0be495508d51f588a-f70d0e59-0fb0-4473-9f19-b4024cc340be-7296\",\"AppId\":1000,\"UserId\":\"2ef8378e-3497-4357-ab8d-5c23776feb89\",\"Id\":\"b072d095-f9a6-4483-b82e-74d14169b709\",\"ProcessStartTime\":639341589837357052,\"SkuName\":null,\"VSExeVersion\":null,\"BucketFiltersToEnableWatsonForFaults\":[{\"AdditionalProperties\":[],\"Id\":\"a02930d9-c607-41c3-8698-0fd9196735a5\",\"WatsonEventType\":\"VisualStudioNonFatalErrors2\",\"BucketParameterFilters\":[null,null,\"(?i)vs\\.setup.*\",null,null,null,null,null,null,null]},{\"AdditionalProperties\":[],\"Id\":\"64a13603-6d89-42e4-a299-13f77e5ad306\",\"WatsonEventType\":\"VisualStudioNonFatalErrors2\",\"BucketParameterFilters\":[null,null,\"(?i)vs\\.willow.*\",null,null,null,null,null,null,null]}],\"BucketFiltersToAddDumpsToFaults\":[]}"
+[348c:0004][2026-12-29T19:36:40] Telemetry session ID: b072d095-f9a6-4483-b82e-74d14169b709
+[348c:0001][2026-12-29T19:36:40] Creating new ExperimentationService
+[348c:0001][2026-12-29T19:36:40] Telemetry property VS.ABExp.Flights : lazytoolboxinit;fwlargebuffer;refactoring;spmoretempsbtn1;asloff;keybindgoldbarext;asynccsproj;vsfricheditor;completionapi;4f604693:30775293
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.source : WPF
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.locale : en-US
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.installerversion : 4.0.2153.56108
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.startmethod : direct
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.activityid : 499788b2-7420-4f00-84d1-a0535850c5e5
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.campaign : 
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.passive : False
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.quiet : False
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.processtype : service
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.iselevated : True
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.issystem : False
+[348c:0004][2026-12-29T19:36:40] Telemetry property vs.willow.isadmin : True
+[348c:0001][2026-12-29T19:36:40] Authenticode verification returned 0x00000000 for path: C:\Program Files (x86)\Microsoft Visual Studio\Installer\setup.exe.
+[348c:0001][2026-12-29T19:36:40] Starting the elevated pipe handler 32f2bb26bccf476ca165e45c4787eadc from ElevatedApplication
+[348c:0004][2026-12-29T19:36:41] Checking if shortcut 'C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Visual Studio Installer.lnk' has the same target as 'Visual Studio Installer'.
+[348c:0004][2026-12-29T19:36:41] Checking if shortcut 'C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Visual Studio Installer.lnk' has the same target as 'Visual Studio Installer'.
+[348c:0004][2026-12-29T19:36:41] Successfully unregistered service VSInstallerElevationService.
+[348c:0004][2026-12-29T19:36:41] Starting C:\Users\Dev\AppData\Local\Temp\hxqlniwf.bs2\vs_installer.windows.exe with arguments /uninstall 6F320B93-EE3C-4826-85E0-ADF79F8D4C61 "Visual Studio Installer" "C:\Program Files (x86)\Microsoft Visual Studio\Installer" 6 5000
+[348c:0004][2026-12-29T19:36:41] Successfully started uninstall
+[348c:000d][2026-12-29T19:36:42] RPC Disconnected: RemotePartyTerminated, Description: Reached end of stream.
+[348c:0001][2026-12-29T19:36:43] ManifestVerifier Result: Success
+[348c:0001][2026-12-29T19:36:43] Closing the installer with exit code 0
+[348c:0001][2026-12-29T19:36:43] Exit Code: 0
+[348c:0001][2026-12-29T19:36:43] Releasing singleton lock.
+[348c:0001][2026-12-29T19:36:43] Singleton lock does not exist. Releasing singleton lock skipped.
+[348c:0001][2026-12-29T19:36:45] ManifestVerifier Result: Success
+[348c:0001][2026-12-29T19:36:45] ManifestVerifier Result: Success

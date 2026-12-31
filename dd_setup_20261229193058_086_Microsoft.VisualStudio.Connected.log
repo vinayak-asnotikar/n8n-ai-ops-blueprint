@@ -1,0 +1,60 @@
+[35b8:000c][2026-12-29T19:31:20] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Commands/Microsoft.VisualStudio.Commands.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Commands\Microsoft.VisualStudio.Commands.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Commands/Microsoft.VisualStudio.Commands.pkgdef
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Commands\Microsoft.VisualStudio.Commands.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Commands/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Commands\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Connected/trust.registration.json
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Connected\trust.registration.json file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Connected/crl.registration.json
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Connected\crl.registration.json file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.QualityTools.CheckinPolicies.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.QualityTools.CheckinPolicies.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.TestImpact.Analysis.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.TestImpact.Analysis.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.TestImpact.Common.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.TestImpact.Common.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Azure.ActiveDirectory.GraphClient.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Azure.ActiveDirectory.GraphClient.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Data.Edm.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Data.Edm.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Data.OData.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Data.OData.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Data.Services.Client.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Data.Services.Client.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.IdentityModel.Clients.ActiveDirectory.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.IdentityModel.Clients.ActiveDirectory.Platform.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.IdentityModel.Clients.ActiveDirectory.Platform.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Octokit.GraphQL.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Octokit.GraphQL.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Octokit.GraphQL.core.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Octokit.GraphQL.core.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/AxInterop.WMPLib.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AxInterop.WMPLib.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/WMPLib.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\WMPLib.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Ben.Demystifier.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Ben.Demystifier.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Azure.Management.ResourceManager.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Azure.Management.ResourceManager.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/Octokit.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Octokit.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PrivateAssemblies/AdalV5/Microsoft.IdentityModel.Clients.ActiveDirectory.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AdalV5\Microsoft.IdentityModel.Clients.ActiveDirectory.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PublicAssemblies/Microsoft.VisualStudio.RpcContracts.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.RpcContracts.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PublicAssemblies/StreamJsonRpc.1.x/StreamJsonRpc.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\StreamJsonRpc.1.x\StreamJsonRpc.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PublicAssemblies/StreamJsonRpc.2.x/StreamJsonRpc.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\StreamJsonRpc.2.x\StreamJsonRpc.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PublicAssemblies/Nerdbank.Streams.2.x/Nerdbank.Streams.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Nerdbank.Streams.2.x\Nerdbank.Streams.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PublicAssemblies/MessagePack.2.x/MessagePack.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\MessagePack.2.x\MessagePack.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Processing file /Contents/Common7/IDE/PublicAssemblies/MessagePack.2.x/MessagePack.Annotations.dll
+[35b8:000c][2026-12-29T19:31:20] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\MessagePack.2.x\MessagePack.Annotations.dll file deleted.
+[35b8:000c][2026-12-29T19:31:20] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:20] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:20] Package executed successfully. Return code: 0

@@ -1,0 +1,44 @@
+[35b8:000c][2026-12-29T19:31:05] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Linux/Linux/ConnectionManager.extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Linux\Linux\ConnectionManager.extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Linux/Linux/Microsoft.VisualStudio.Linux.ConnectionManager.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Linux\Linux\Microsoft.VisualStudio.Linux.ConnectionManager.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Linux/Linux/Microsoft.VisualStudio.Linux.ConnectionManager.pkgdef
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Linux\Linux\Microsoft.VisualStudio.Linux.ConnectionManager.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Linux/Linux/Microsoft.VisualStudio.Linux.ConnectionManager.Contracts.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Linux\Linux\Microsoft.VisualStudio.Linux.ConnectionManager.Contracts.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Linux/Linux/ThirdPartyNotices.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Linux\Linux\ThirdPartyNotices.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.Linux.ConnectionManager.Contracts.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.Linux.ConnectionManager.Contracts.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.Linux.ConnectionManager.Store.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.Linux.ConnectionManager.Store.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/liblinux.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\liblinux.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/liblinux.IO.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\liblinux.IO.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/liblinux.Local.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\liblinux.Local.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/VS.Renci.SshNet.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\VS.Renci.SshNet.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/Visual CPP for Linux Development ThirdPartyNotices.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Visual CPP for Linux Development ThirdPartyNotices.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/CommandLine.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\CommandLine.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/liblinux.Local/devcontainers-cli-0.60.0.tgz
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\liblinux.Local\devcontainers-cli-0.60.0.tgz file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/PrivateAssemblies/liblinux.Local/provision-openssh.sh
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\liblinux.Local\provision-openssh.sh file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/ConnectionManager.exe
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Linux\bin\ConnectionManagerExe\ConnectionManager.exe file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/ConnectionManager.exe.config
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Linux\bin\ConnectionManagerExe\ConnectionManager.exe.config file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/NOTICE.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Linux\bin\ConnectionManagerExe\NOTICE.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/IDE/VC/Linux/bin/ConnectionManagerExe/liblinux.dll
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\Linux\bin\ConnectionManagerExe\liblinux.dll file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/Tools/vsdevcmd/ext/ConnectionManagerExe.bat
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\vsdevcmd\ext\ConnectionManagerExe.bat file deleted.
+[35b8:000c][2026-12-29T19:31:05] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:05] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:05] Package executed successfully. Return code: 0

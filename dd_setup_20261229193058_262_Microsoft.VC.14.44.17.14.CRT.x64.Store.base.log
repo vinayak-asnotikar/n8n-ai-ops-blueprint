@@ -1,0 +1,196 @@
+[35b8:000c][2026-12-29T19:33:08] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/Auxiliary/Microsoft.VC.Paths.x64.Store.props
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\Auxiliary\Microsoft.VC.Paths.x64.Store.props file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/handlers.asm
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\handlers.asm file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/memcmp.asm
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\memcmp.asm file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/memcpy.asm
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\memcpy.asm file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/memmove.asm
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\memmove.asm file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/memset.asm
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\memset.asm file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/strchr.c
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\strchr.c file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/strrchr.c
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\strrchr.c file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/strstr.c
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\strstr.c file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/wcschr.c
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\wcschr.c file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/wcsrchr.c
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\wcsrchr.c file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/wcsstr.c
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\wcsstr.c file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/gshandlereh.cpp
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\gshandlereh.cpp file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/crt/src/x64/gshandlereh4.cpp
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\crt\src\x64\gshandlereh4.cpp file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/Microsoft.VisualC.STLCLR.dll
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\Microsoft.VisualC.STLCLR.dll file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/aligned_new.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\aligned_new.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/binmode.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\binmode.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/chkstk.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\chkstk.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/commode.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\commode.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/comsupp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\comsupp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/comsuppd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/comsuppw.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppw.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/comsuppwd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\comsuppwd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/concrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\concrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/concrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\concrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/delayimp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\delayimp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/exe_initialize_mta.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\exe_initialize_mta.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/invalidcontinue.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\invalidcontinue.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/iso_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\iso_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/legacy_stdio_definitions.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\legacy_stdio_definitions.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/legacy_stdio_float_rounding.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\legacy_stdio_float_rounding.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/legacy_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\legacy_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/loosefpmath.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\loosefpmath.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcprt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcprtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcprtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/msvcrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\msvcrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/newmode.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\newmode.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/noarg.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\noarg.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/noenv.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\noenv.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/notelemetry.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\notelemetry.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/nothrownew.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\nothrownew.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/oldnames.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\oldnames.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/ptrustm.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\ptrustm.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/ptrustmd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\ptrustmd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/setargv.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\setargv.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/threadlocale.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\threadlocale.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcamp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcamp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcampd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcampd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vccorlib.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vccorlib.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vccorlibd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vccorlibd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcomp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcomp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcompd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcompd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcruntime.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/vcruntimed.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\vcruntimed.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/wsetargv.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\wsetargv.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/concrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\concrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/concrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\concrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/msvcprt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\msvcprt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/msvcprtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\msvcprtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/msvcrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\msvcrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/msvcrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\msvcrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/oldnames.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\oldnames.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vcamp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vcamp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vcampd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vcampd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vccorlib.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vccorlib.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vccorlibd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vccorlibd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vcomp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vcomp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vcompd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vcompd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vcruntime.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/vcruntimed.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\vcruntimed.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/exe_initialize_mta.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\exe_initialize_mta.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/iso_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\iso_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/legacy_stdio_definitions.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\legacy_stdio_definitions.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/legacy_stdio_float_rounding.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\legacy_stdio_float_rounding.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/store/legacy_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\store\legacy_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/concrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\concrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/concrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\concrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/msvcprt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\msvcprt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/msvcprtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\msvcprtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/msvcrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\msvcrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/msvcrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\msvcrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/oldnames.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\oldnames.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vcamp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vcamp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vcampd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vcampd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vccorlib.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vccorlib.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vccorlibd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vccorlibd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vcomp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vcomp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vcompd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vcompd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vcruntime.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/vcruntimed.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\vcruntimed.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/exe_initialize_mta.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\exe_initialize_mta.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/iso_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\iso_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/legacy_stdio_definitions.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\legacy_stdio_definitions.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/legacy_stdio_float_rounding.obj
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\legacy_stdio_float_rounding.obj file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x64/uwp/legacy_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x64\uwp\legacy_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:08] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:08] Package executed successfully. Return code: 0

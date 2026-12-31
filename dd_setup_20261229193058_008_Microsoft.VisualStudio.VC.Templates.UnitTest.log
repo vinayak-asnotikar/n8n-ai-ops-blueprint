@@ -1,0 +1,22 @@
+[35b8:000c][2026-12-29T19:31:06] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/ItemTemplates/VisualC/1033/BasicUnitTest/BasicUnitTest.vstemplate
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ItemTemplates\VisualC\1033\BasicUnitTest\BasicUnitTest.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/ItemTemplates/VisualC/1033/BasicUnitTest/UnitTest.cpp
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ItemTemplates\VisualC\1033\BasicUnitTest\UnitTest.cpp file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/ItemTemplates/VisualC/1033/UnitTestWizard/UnitTestWizard.vstemplate
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ItemTemplates\VisualC\1033\UnitTestWizard\UnitTestWizard.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/Test/Test.vstdir
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\Test\Test.vstdir file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/Test/NativeUnitTest/NativeUnitTest.vstemplate
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\Test\NativeUnitTest\NativeUnitTest.vstemplate file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Common7/IDE/ProjectTemplates/VC/Test/NativeUnitTest/unittest.cpp
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\VC\Test\NativeUnitTest\unittest.cpp file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /Contents/Msbuild/Microsoft/VC/v160/Microsoft.Cpp.UnitTest.props
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Msbuild\Microsoft\VC\v160\Microsoft.Cpp.UnitTest.props file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /contents/Common7/IDE/ItemTemplates/Microsoft.VisualStudio.VC.Templates.UnitTest.Item..vstman
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ItemTemplates\Microsoft.VisualStudio.VC.Templates.UnitTest.Item..vstman file deleted.
+[35b8:000c][2026-12-29T19:31:06] Processing file /contents/Common7/IDE/ProjectTemplates/Microsoft.VisualStudio.VC.Templates.UnitTest.Project..vstman
+[35b8:000c][2026-12-29T19:31:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\ProjectTemplates\Microsoft.VisualStudio.VC.Templates.UnitTest.Project..vstman file deleted.
+[35b8:000c][2026-12-29T19:31:06] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:06] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:06] Package executed successfully. Return code: 0

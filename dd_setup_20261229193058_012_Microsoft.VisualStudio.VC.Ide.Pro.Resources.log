@@ -1,0 +1,38 @@
+[35b8:000c][2026-12-29T19:31:07] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/.NET/Installer/scripts/1033/default.js
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\.NET\Installer\scripts\1033\default.js file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/.NET/Installer/templates/1033/newinstaller.cpp
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\.NET\Installer\templates\1033\newinstaller.cpp file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/.NET/Installer/templates/1033/templates.inf
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\.NET\Installer\templates\1033\templates.inf file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/.NET/Installer/templates/1033/newinstaller.h
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\.NET\Installer\templates\1033\newinstaller.h file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/.NET/XMLSchema/Scripts/1033/default.js
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\.NET\XMLSchema\Scripts\1033\default.js file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/.NET/XMLSchema/Templates/1033/newxmlschema.xsd
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\.NET\XMLSchema\Templates\1033\newxmlschema.xsd file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/.NET/XMLSchema/Templates/1033/templates.inf
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\.NET\XMLSchema\Templates\1033\templates.inf file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/DEFFile/Scripts/1033/default.js
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\DEFFile\Scripts\1033\default.js file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/DEFFile/Templates/1033/empty.def
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\DEFFile\Templates\1033\empty.def file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/DEFFile/Templates/1033/root.def
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\DEFFile\Templates\1033\root.def file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/RCFile/Scripts/1033/default.js
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\RCFile\Scripts\1033\default.js file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/RCFile/Templates/1033/templates.inf
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\RCFile\Templates\1033\templates.inf file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/RCFile/Templates/1033/rcfile.rc
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\RCFile\Templates\1033\rcfile.rc file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/RCFile/Templates/1033/resource.h
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\RCFile\Templates\1033\resource.h file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/ResourceScript/scripts/1033/default.js
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\ResourceScript\scripts\1033\default.js file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/ResourceScript/Templates/1033/rcfile.rc
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\ResourceScript\Templates\1033\rcfile.rc file deleted.
+[35b8:000c][2026-12-29T19:31:07] Processing file /Contents/Common7/IDE/VC/VCWizards/CodeWiz/Generic/ResourceScript/Templates/1033/resource.h
+[35b8:000c][2026-12-29T19:31:07] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VC\VCWizards\CodeWiz\Generic\ResourceScript\Templates\1033\resource.h file deleted.
+[35b8:000c][2026-12-29T19:31:07] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:07] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:07] Package executed successfully. Return code: 0

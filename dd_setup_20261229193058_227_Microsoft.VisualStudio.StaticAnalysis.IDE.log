@@ -1,0 +1,58 @@
+[35b8:000c][2026-12-29T19:33:06] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/stanpackage.manifest
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\stanpackage.manifest file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/CodeAnalysis/Microsoft.VisualStudio.CodeAnalysis.VCPlugin.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CodeAnalysis\Microsoft.VisualStudio.CodeAnalysis.VCPlugin.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/CodeAnalysis/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\CodeAnalysis\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/CodeAnalysis_Directories_x86.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\CodeAnalysis_Directories_x86.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/StanCore_reg.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\StanCore_reg.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/StanCore_reg2.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\StanCore_reg2.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/stanpackage.vrg_45400.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\stanpackage.vrg_45400.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/StanPackage_SolutionPage_reg.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\StanPackage_SolutionPage_reg.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/Stan_RulesetEditor_reg_x86.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\Stan_RulesetEditor_reg_x86.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/stanpolicy.dll_42798_____x86.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\stanpolicy.dll_42798_____x86.3643236F_FC70_11D3_A536_0090278A1BB8.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/Extensions/StaticAnalysis/CodeAnalysis_RuleSetIcon_reg.pkgdef
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\StaticAnalysis\CodeAnalysis_RuleSetIcon_reg.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/NewFileItems/RuleSet.ruleset
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\NewFileItems\RuleSet.ruleset file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Architecture-msil.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Architecture-msil.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/FxCopSdk.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\FxCopSdk.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.Cci.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.Cci.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.CodeAnalysis.Common.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.CodeAnalysis.Common.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.CodeAnalysis.Interop.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.CodeAnalysis.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.TeamTest.TestGeneration.Cci.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.TeamTest.TestGeneration.Cci.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/phx.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\phx.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/runtime-vccrt-win-msil.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\runtime-vccrt-win-msil.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/MetricsPackage.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\MetricsPackage.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/StanCore.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\StanCore.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.DeveloperTools.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.DeveloperTools.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.CodeAnalysis.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.CodeAnalysis.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.CodeAnalysis.Sdk.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.CodeAnalysis.Sdk.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/Microsoft.VisualStudio.CodeAnalysis.Sdk.UI.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Microsoft.VisualStudio.CodeAnalysis.Sdk.UI.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Common7/IDE/PrivateAssemblies/stanpackage.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\stanpackage.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:06] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:06] Package executed successfully. Return code: 0

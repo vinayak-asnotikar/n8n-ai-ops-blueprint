@@ -1,0 +1,46 @@
+[35b8:000c][2026-12-29T19:31:27] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTemplate.ico
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTemplate.ico file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform.exe
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform.exe file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform.exe.config
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform.exe.config file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransformCore.exe
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransformCore.exe file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransformCore.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransformCore.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransformCore.runtimeconfig.json
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransformCore.runtimeconfig.json file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransformCore.deps.json
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransformCore.deps.json file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransformCoreResolver.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransformCoreResolver.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/PublicAssemblies/Microsoft.VisualStudio.TextTemplating.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.TextTemplating.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/PublicAssemblies/Microsoft.VisualStudio.TextTemplating.Interfaces.10.0.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.TextTemplating.Interfaces.10.0.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/PublicAssemblies/Microsoft.VisualStudio.TextTemplating.Interfaces.11.0.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.TextTemplating.Interfaces.11.0.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/PublicAssemblies/Microsoft.VisualStudio.TextTemplating.Core.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.TextTemplating.Core.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/PublicAssemblies/Microsoft.VisualStudio.TextTemplating.Interfaces.Core.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Microsoft.VisualStudio.TextTemplating.Interfaces.Core.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/Microsoft.Win32.SystemEvents.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\Microsoft.Win32.SystemEvents.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/System.CodeDom.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\System.CodeDom.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/System.CommandLine.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\System.CommandLine.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/System.Configuration.ConfigurationManager.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\System.Configuration.ConfigurationManager.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/System.Management.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\System.Management.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/System.Security.Cryptography.ProtectedData.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\System.Security.Cryptography.ProtectedData.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/System.Security.Permissions.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\System.Security.Permissions.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Processing file /Contents/Common7/IDE/TextTransform/System.Windows.Extensions.dll
+[35b8:000c][2026-12-29T19:31:27] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\TextTransform\System.Windows.Extensions.dll file deleted.
+[35b8:000c][2026-12-29T19:31:27] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:27] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:27] Package executed successfully. Return code: 0

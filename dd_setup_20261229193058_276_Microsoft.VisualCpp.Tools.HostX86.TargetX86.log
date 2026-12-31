@@ -1,0 +1,8 @@
+[35b8:000c][2026-12-29T19:33:09] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:09] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/VC/vc.tools.hostx86.targetx86.pkgdef
+[35b8:000c][2026-12-29T19:33:09] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\VC\vc.tools.hostx86.targetx86.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:09] Processing file /Contents/VC/Auxiliary/Build/vcvars32.bat
+[35b8:000c][2026-12-29T19:33:09] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvars32.bat file deleted.
+[35b8:000c][2026-12-29T19:33:09] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:09] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:09] Package executed successfully. Return code: 0

@@ -1,0 +1,22 @@
+[35b8:000c][2026-12-29T19:31:24] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/Azure.ResourceManager.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\Azure.ResourceManager.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/2.0.0.0/Microsoft.Rest.ClientRuntime.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\2.0.0.0\Microsoft.Rest.ClientRuntime.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/3.0.0.0/Microsoft.Rest.ClientRuntime.Azure.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\3.0.0.0\Microsoft.Rest.ClientRuntime.Azure.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/Storage/Azure.Core.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\Storage\Azure.Core.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/Storage/Azure.Storage.Blobs.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\Storage\Azure.Storage.Blobs.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/Storage/Azure.Storage.Common.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\Storage\Azure.Storage.Common.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/Storage/Azure.Storage.Queues.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\Storage\Azure.Storage.Queues.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/Storage/Microsoft.Azure.Management.Storage.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\Storage\Microsoft.Azure.Management.Storage.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Contents/Common7/IDE/PrivateAssemblies/AzureSDK/Storage/System.Memory.Data.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\AzureSDK\Storage\System.Memory.Data.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:24] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:24] Package executed successfully. Return code: 0

@@ -1,0 +1,102 @@
+[35b8:000c][2026-12-29T19:33:06] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Architecture-msil.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Architecture-msil.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/CodeAnalysis.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\CodeAnalysis.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/CustomDictionary.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\CustomDictionary.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/FxCopCmd.exe
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\FxCopCmd.exe file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/FxCopCmd.exe.config
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\FxCopCmd.exe.config file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/FxCopCommon.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\FxCopCommon.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/FxCopSdk.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\FxCopSdk.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Microsoft.Cci.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Microsoft.Cci.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Microsoft.VisualStudio.CodeAnalysis.Common.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Microsoft.VisualStudio.CodeAnalysis.Common.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Microsoft.VisualStudio.CodeAnalysis.DataflowModels.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Microsoft.VisualStudio.CodeAnalysis.DataflowModels.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Microsoft.VisualStudio.CodeAnalysis.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Microsoft.VisualStudio.CodeAnalysis.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Microsoft.VisualStudio.CodeAnalysis.Interop.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Microsoft.VisualStudio.CodeAnalysis.Interop.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Microsoft.VisualStudio.CodeAnalysis.Phoenix.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Microsoft.VisualStudio.CodeAnalysis.Phoenix.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Microsoft.VisualStudio.CodeAnalysis.Phoenix.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Microsoft.VisualStudio.CodeAnalysis.Phoenix.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/phx.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\phx.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/runtime-vccrt-win-msil.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\runtime-vccrt-win-msil.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/FxCopCmd.exe.manifest
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\FxCopCmd.exe.manifest file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/mssp7en.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\mssp7en.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/mssp7en.lex
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\mssp7en.lex file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/msdia140.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\msdia140.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/msdia140.dll.manifest
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\msdia140.dll.manifest file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Engines/IntrospectionAnalysisEngine.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Engines\IntrospectionAnalysisEngine.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Engines/PhoenixAnalysisEngine.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Engines\PhoenixAnalysisEngine.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/system32.bin
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\system32.bin file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop2.0.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop2.0.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop2.0SP1.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop2.0SP1.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop2.0SP2.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop2.0SP2.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop3.0.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop3.0.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop3.0SP1.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop3.0SP1.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop3.0SP2.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop3.0SP2.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop3.5.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop3.5.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Repository/Compatibility/Desktop3.5SP1.xml
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Repository\Compatibility\Desktop3.5SP1.xml file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/DataflowRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\DataflowRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/DesignRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\DesignRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/GlobalizationRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\GlobalizationRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/InteroperabilityRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\InteroperabilityRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/MaintainabilityRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\MaintainabilityRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/MobilityRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\MobilityRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/NamingRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\NamingRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/PerformanceRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\PerformanceRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/PortabilityRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\PortabilityRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/ReliabilityRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\ReliabilityRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/SecurityRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\SecurityRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/UsageRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\UsageRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Rules/SecurityTransparencyRules.dll
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Rules\SecurityTransparencyRules.dll file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Xml/CodeAnalysisReport.xsl
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Xml\CodeAnalysisReport.xsl file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Xml/FxCopReport.xsl
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Xml\FxCopReport.xsl file deleted.
+[35b8:000c][2026-12-29T19:33:06] Processing file /Contents/Team Tools/Static Analysis Tools/FxCop/Xml/VSConsoleOutput.xsl
+[35b8:000c][2026-12-29T19:33:06] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Team Tools\Static Analysis Tools\FxCop\Xml\VSConsoleOutput.xsl file deleted.
+[35b8:000c][2026-12-29T19:33:06] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:06] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:06] Package executed successfully. Return code: 0

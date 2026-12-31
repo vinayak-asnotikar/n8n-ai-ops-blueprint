@@ -1,0 +1,26 @@
+[35b8:000c][2026-12-29T19:31:24] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:24] Processing file /extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Microsoft.VisualStudio.Copilot.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\Microsoft.VisualStudio.Copilot.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Microsoft.VisualStudio.Extensibility.Copilot.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\Microsoft.VisualStudio.Extensibility.Copilot.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Microsoft.VisualStudio.Extensibility.Copilot.Configuration.dll
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\Microsoft.VisualStudio.Extensibility.Copilot.Configuration.dll file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Microsoft.VisualStudio.Copilot.pdb
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\Microsoft.VisualStudio.Copilot.pdb file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Microsoft.VisualStudio.Copilot.xml
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\Microsoft.VisualStudio.Copilot.xml file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Microsoft.VisualStudio.Copilot.Contracts.pkgdef
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\Microsoft.VisualStudio.Copilot.Contracts.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /Copilot.png
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\Copilot.png file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /LICENSE.md
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\LICENSE.md file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /manifest.json
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\manifest.json file deleted.
+[35b8:000c][2026-12-29T19:31:24] Processing file /catalog.json
+[35b8:000c][2026-12-29T19:31:24] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Microsoft.VisualStudio.Copilot.Contracts\catalog.json file deleted.
+[35b8:000c][2026-12-29T19:31:24] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:24] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:24] Package executed successfully. Return code: 0

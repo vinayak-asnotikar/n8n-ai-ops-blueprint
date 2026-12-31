@@ -1,0 +1,638 @@
+[35b8:000c][2026-12-29T19:33:12] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_all_public_headers.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_all_public_headers.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_bit_utils.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_bit_utils.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_chrono.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_chrono.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_cxx_stdatomic.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_cxx_stdatomic.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_filebuf.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_filebuf.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_format_ucd_tables.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_format_ucd_tables.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_formatter.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_formatter.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_heap_algorithms.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_heap_algorithms.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_int128.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_int128.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_iter_core.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_iter_core.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_minmax.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_minmax.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_ostream.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_ostream.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_print.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_print.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_ranges_to.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_ranges_to.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_ranges_tuple_formatter.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_ranges_tuple_formatter.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_sanitizer_annotate_container.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_sanitizer_annotate_container.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_string_view.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_string_view.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_system_error_abi.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_system_error_abi.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_threads_core.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_threads_core.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_tzdb.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_tzdb.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/__msvc_xlocinfo_types.hpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\__msvc_xlocinfo_types.hpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/agents.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\agents.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/agile.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\agile.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/algorithm
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\algorithm file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ammintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ammintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/amp.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\amp.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/amp_graphics.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\amp_graphics.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/amp_math.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\amp_math.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/amp_short_vectors.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\amp_short_vectors.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/amprt.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\amprt.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/amprt_exceptions.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\amprt_exceptions.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/any
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\any file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/arm64_neon.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\arm64_neon.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/arm64intr.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\arm64intr.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/arm_neon.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\arm_neon.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/armintr.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\armintr.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/array
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\array file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/atomic
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\atomic file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/barrier
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\barrier file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/bit
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\bit file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/bitset
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\bitset file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cassert
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cassert file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/castguard.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\castguard.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ccomplex
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ccomplex file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cctype
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cctype file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cerrno
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cerrno file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cfenv
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cfenv file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cfguard.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cfguard.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cfloat
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cfloat file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/charconv
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\charconv file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/chrono
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\chrono file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cinttypes
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cinttypes file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ciso646
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ciso646 file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/climits
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\climits file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/clocale
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\clocale file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cmath
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cmath file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/codecvt
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\codecvt file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/collection.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\collection.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/comdef.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\comdef.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/comdefsp.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\comdefsp.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/comip.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\comip.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/compare
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\compare file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/complex
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\complex file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/comutil.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\comutil.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concepts
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concepts file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concrt.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concrt.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concrtrm.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concrtrm.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concurrencysal.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concurrencysal.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concurrent_priority_queue.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concurrent_priority_queue.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concurrent_queue.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concurrent_queue.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concurrent_unordered_map.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concurrent_unordered_map.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concurrent_unordered_set.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concurrent_unordered_set.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/concurrent_vector.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\concurrent_vector.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/condition_variable
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\condition_variable file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/coroutine
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\coroutine file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/crtdefs.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\crtdefs.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/crtversion.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\crtversion.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/csetjmp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\csetjmp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/csignal
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\csignal file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstdalign
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstdalign file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstdarg
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstdarg file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstdbool
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstdbool file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstddef
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstddef file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstdint
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstdint file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstdio
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstdio file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstdlib
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstdlib file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cstring
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cstring file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ctgmath
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ctgmath file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ctime
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ctime file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cuchar
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cuchar file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cwchar
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cwchar file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cwctype
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cwctype file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/delayhlp.cpp
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\delayhlp.cpp file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/delayimp.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\delayimp.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/deque
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\deque file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/dloadsup.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\dloadsup.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/dvec.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\dvec.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/eh.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\eh.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ehdata.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ehdata.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ehdata4.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ehdata4.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ehdata4_export.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ehdata4_export.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ehdata_forceinclude.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ehdata_forceinclude.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ehdata_values.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ehdata_values.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/emmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\emmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/exception
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\exception file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/excpt.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\excpt.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/execution
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\execution file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/expected
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\expected file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/filesystem
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\filesystem file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/format
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\format file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/forward_list
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\forward_list file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/fstream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fstream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/functional
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\functional file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/future
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\future file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/fvec.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\fvec.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/gcroot.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\gcroot.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/generator
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\generator file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/hash_map
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\hash_map file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/hash_set
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\hash_set file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/header-units.json
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\header-units.json file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/immintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\immintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/initializer_list
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\initializer_list file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/internal_concurrent_hash.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\internal_concurrent_hash.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/internal_split_ordered_list.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\internal_split_ordered_list.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/intrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\intrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/intrin0.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\intrin0.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/intrin0.inl.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\intrin0.inl.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/invkprxy.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\invkprxy.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/iomanip
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\iomanip file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ios
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ios file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/iosfwd
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\iosfwd file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/iostream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\iostream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/isa_availability.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\isa_availability.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/iso646.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\iso646.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/istream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\istream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/iterator
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\iterator file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ivec.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ivec.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/latch
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\latch file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/limits
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\limits file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/limits.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\limits.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/list
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\list file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/locale
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\locale file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/map
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\map file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/mdspan
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\mdspan file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/memory
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\memory file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/memory_resource
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\memory_resource file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/mm3dnow.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\mm3dnow.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/mmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\mmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/mutex
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\mutex file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/new
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\new file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/nmmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\nmmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/numbers
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\numbers file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/numeric
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\numeric file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/omp.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\omp.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/omp_llvm.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\omp_llvm.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/optional
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\optional file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ostream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ostream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/pmmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\pmmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ppl.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ppl.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/pplawait.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\pplawait.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/pplcancellation_token.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\pplcancellation_token.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/pplinterface.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\pplinterface.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ppltasks.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ppltasks.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ppltaskscheduler.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ppltaskscheduler.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/pplwin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\pplwin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/print
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\print file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/queue
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\queue file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/random
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\random file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ranges
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ranges file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ratio
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ratio file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/regex
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\regex file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/rtcapi.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\rtcapi.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/rttidata.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\rttidata.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sal.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sal.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/scoped_allocator
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\scoped_allocator file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/semaphore
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\semaphore file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/set
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\set file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/setjmp.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\setjmp.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/setjmpex.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\setjmpex.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/shared_mutex
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\shared_mutex file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/smmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\smmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/source_location
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\source_location file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/span
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\span file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/spanstream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\spanstream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/sstream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\sstream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stack
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stack file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stacktrace
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stacktrace file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stdarg.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdarg.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stdatomic.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdatomic.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stdbool.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdbool.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stdexcept
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdexcept file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stdfloat
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdfloat file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stdint.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stdint.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/stop_token
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\stop_token file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/streambuf
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\streambuf file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/string
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\string file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/string_view
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\string_view file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/strstream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\strstream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/syncstream
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\syncstream file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/system_error
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\system_error file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/thread
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\thread file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/threads.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\threads.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/tmmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\tmmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/tuple
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\tuple file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/type_traits
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\type_traits file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/typeindex
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\typeindex file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/typeinfo
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\typeinfo file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/unordered_map
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\unordered_map file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/unordered_set
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\unordered_set file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/use_ansi.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\use_ansi.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/utility
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\utility file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vadefs.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vadefs.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/valarray
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\valarray file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/varargs.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\varargs.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/variant
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\variant file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcclr.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcclr.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vccorlib.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vccorlib.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_c11_atomic_support.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_c11_atomic_support.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_c11_stdatomic.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_c11_stdatomic.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_exception.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_exception.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_new.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_new.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_new_debug.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_new_debug.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_startup.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_startup.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_string.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_string.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vcruntime_typeinfo.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vcruntime_typeinfo.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/vector
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\vector file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/version
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\version file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/wmmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\wmmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xatomic.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xatomic.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xatomic_wait.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xatomic_wait.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xbit_ops.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xbit_ops.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xcall_once.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xcall_once.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xcharconv.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xcharconv.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xcharconv_ryu.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xcharconv_ryu.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xcharconv_ryu_tables.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xcharconv_ryu_tables.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xcharconv_tables.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xcharconv_tables.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xerrc.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xerrc.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xfacet
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xfacet file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xfilesystem_abi.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xfilesystem_abi.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xhash
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xhash file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xiosbase
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xiosbase file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xkeycheck.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xkeycheck.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xlocale
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xlocale file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xlocbuf
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xlocbuf file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xlocinfo
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xlocinfo file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xlocmes
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xlocmes file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xlocmon
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xlocmon file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xlocnum
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xlocnum file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xloctime
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xloctime file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xmemory
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xmemory file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xmmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xmmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xnode_handle.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xnode_handle.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xpolymorphic_allocator.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xpolymorphic_allocator.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xsmf_control.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xsmf_control.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xstring
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xstring file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xthreads.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xthreads.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xtimec.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xtimec.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xtr1common
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xtr1common file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xtree
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xtree file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xutility
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xutility file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xxamp.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xxamp.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/xxamp_inl.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\xxamp_inl.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/ymath.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\ymath.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/yvals.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\yvals.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/yvals_core.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\yvals_core.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/zmmintrin.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\zmmintrin.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/listing.inc
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\listing.inc file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/srv.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\srv.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/adapter
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\adapter file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/algorithm
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\algorithm file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/deque
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\deque file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/functional
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\functional file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/hash_map
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\hash_map file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/hash_set
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\hash_set file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/iterator
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\iterator file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/list
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\list file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/map
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\map file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/memory
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\memory file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/numeric
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\numeric file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/queue
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\queue file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/set
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\set file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/stack
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\stack file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/utility
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\utility file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/vector
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\vector file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/xhash
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\xhash file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/xtree
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\xtree file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/cliext/xutility
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\cliext\xutility file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/CodeAnalysis/sourceannotations.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\CodeAnalysis\sourceannotations.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/CodeAnalysis/Warnings.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\CodeAnalysis\Warnings.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/CodeAnalysis/ConcurrencyCheck/warnings.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\CodeAnalysis\ConcurrencyCheck\warnings.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/CodeAnalysis/CppCoreCheck/warnings.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\CodeAnalysis\CppCoreCheck\warnings.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/CodeAnalysis/EnumIndex/warnings.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\CodeAnalysis\EnumIndex\warnings.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/CodeAnalysis/HResultCheck/warnings.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\CodeAnalysis\HResultCheck\warnings.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/CodeAnalysis/VariantClear/warnings.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\CodeAnalysis\VariantClear\warnings.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/experimental/coroutine
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\experimental\coroutine file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/experimental/filesystem
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\experimental\filesystem file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/experimental/generator
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\experimental\generator file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/experimental/resumable
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\experimental\resumable file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/Manifest/dpiaware.manifest
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\Manifest\dpiaware.manifest file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/Manifest/PerMonitorHighDPIAware.manifest
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\Manifest\PerMonitorHighDPIAware.manifest file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/all.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\all.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/appdomain.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\appdomain.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/auto_gcroot.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\auto_gcroot.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/auto_handle.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\auto_handle.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/event.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\event.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/gcroot.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\gcroot.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/lock.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\lock.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/marshal.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\marshal.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/marshal_atl.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\marshal_atl.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/marshal_cppstd.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\marshal_cppstd.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/marshal_windows.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\marshal_windows.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/safebool.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\safebool.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/msclr/com/ptr.h
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\msclr\com\ptr.h file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/modules/modules.json
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\modules\modules.json file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/modules/std.compat.ixx
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\modules\std.compat.ixx file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/modules/std.ixx
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\modules\std.ixx file deleted.
+[35b8:000c][2026-12-29T19:33:12] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:12] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:12] Package executed successfully. Return code: 0

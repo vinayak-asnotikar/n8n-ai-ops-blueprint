@@ -1,0 +1,460 @@
+[35b8:000c][2026-12-29T19:31:05] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/Common7/Tools/vsdevcmd/ext/vcpkg.bat
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\Tools\vsdevcmd\ext\vcpkg.bat file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/.vcpkg-root
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\.vcpkg-root file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/LICENSE.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\LICENSE.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/NOTICE.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\NOTICE.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg-artifacts.mjs
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg-artifacts.mjs file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg-bundle.json
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg-bundle.json file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg-cmd.cmd
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg-cmd.cmd file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg-init
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg-init file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg-init.cmd
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg-init.cmd file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg-init.ps1
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg-init.ps1 file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg-version.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg-version.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/vcpkg.exe
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\vcpkg.exe file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/addPoshVcpkgToPowershellProfile.ps1
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\addPoshVcpkgToPowershellProfile.ps1 file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/build_info.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\build_info.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/ports.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\ports.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/vcpkg-tools.json
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\vcpkg-tools.json file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/vcpkg_completion.bash
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\vcpkg_completion.bash file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/vcpkg_completion.fish
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\vcpkg_completion.fish file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/vcpkg_completion.zsh
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\vcpkg_completion.zsh file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/vcpkg.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\vcpkg.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/make_wrapper/cl_cpp_wrapper
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\make_wrapper\cl_cpp_wrapper file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/make_wrapper/windres-rc
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\make_wrapper\windres-rc file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/meson/meson.template.in
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\meson\meson.template.in file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/meson/none.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\meson\none.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/msbuild/applocal.ps1
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\msbuild\applocal.ps1 file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/msbuild/vcpkg-general.xml
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\msbuild\vcpkg-general.xml file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/msbuild/vcpkg.props
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\msbuild\vcpkg.props file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/msbuild/vcpkg.targets
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\msbuild\vcpkg.targets file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/buildsystems/osx/applocal.py
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\buildsystems\osx\applocal.py file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/compile_wrapper_consider_clang-cl.patch
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\compile_wrapper_consider_clang-cl.patch file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/execute_process.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\execute_process.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_acquire_msys.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_acquire_msys.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_add_to_path.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_add_to_path.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_apply_patches.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_apply_patches.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_backup_restore_env_vars.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_backup_restore_env_vars.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_buildpath_length_warning.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_buildpath_length_warning.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_build_cmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_build_cmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_build_make.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_build_make.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_build_msbuild.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_build_msbuild.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_build_ninja.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_build_ninja.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_build_nmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_build_nmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_build_qmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_build_qmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_check_features.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_check_features.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_check_linkage.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_check_linkage.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_clean_executables_in_bin.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_clean_executables_in_bin.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_clean_msbuild.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_clean_msbuild.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_common_definitions.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_common_definitions.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_common_functions.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_common_functions.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_configure_cmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_configure_cmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_configure_gn.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_configure_gn.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_configure_make.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_configure_make.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_configure_meson.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_configure_meson.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_configure_qmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_configure_qmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_copy_pdbs.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_copy_pdbs.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_copy_tools.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_copy_tools.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_copy_tool_dependencies.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_copy_tool_dependencies.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_download_distfile.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_download_distfile.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_download_sourceforge.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_download_sourceforge.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_execute_build_process.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_execute_build_process.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_execute_in_download_mode.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_execute_in_download_mode.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_execute_required_process.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_execute_required_process.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_execute_required_process_repeat.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_execute_required_process_repeat.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_extract_archive.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_extract_archive.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_extract_source_archive.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_extract_source_archive.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_extract_source_archive_ex.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_extract_source_archive_ex.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_fail_port_install.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_fail_port_install.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(7Z).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(7Z).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(BAZEL).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(BAZEL).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(BISON).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(BISON).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(CLANG).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(CLANG).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(DARK).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(DARK).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(DOXYGEN).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(DOXYGEN).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(FLEX).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(FLEX).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(GASPREPROCESSOR).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(GASPREPROCESSOR).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(GIT).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(GIT).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(GN).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(GN).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(GO).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(GO).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(GPERF).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(GPERF).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(JOM).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(JOM).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(MESON).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(MESON).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(NASM).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(NASM).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(NINJA).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(NINJA).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(NUGET).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(NUGET).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(PATCHELF).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(PATCHELF).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(PERL).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(PERL).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(PKGCONFIG).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(PKGCONFIG).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(PYTHON2).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(PYTHON2).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(PYTHON3).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(PYTHON3).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(RUBY).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(RUBY).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(SCONS).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(SCONS).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(SWIG).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(SWIG).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program(YASM).cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program(YASM).cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_acquire_program.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_acquire_program.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_find_fortran.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_find_fortran.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_fixup_cmake_targets.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_fixup_cmake_targets.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_fixup_pkgconfig.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_fixup_pkgconfig.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_from_bitbucket.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_from_bitbucket.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_from_git.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_from_git.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_from_github.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_from_github.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_from_gitlab.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_from_gitlab.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_from_sourceforge.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_from_sourceforge.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_get_program_files_platform_bitness.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_get_program_files_platform_bitness.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_get_windows_sdk.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_get_windows_sdk.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_host_path_list.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_host_path_list.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_cmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_cmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_copyright.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_copyright.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_gn.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_gn.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_make.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_make.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_meson.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_meson.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_msbuild.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_msbuild.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_nmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_nmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_install_qmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_install_qmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_list.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_list.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_minimum_required.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_minimum_required.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_replace_string.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_replace_string.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/vcpkg_test_cmake.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\vcpkg_test_cmake.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_apply_patches.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_apply_patches.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_escape_regex_control_characters.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_escape_regex_control_characters.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_fixup_rpath.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_fixup_rpath.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_fixup_rpath_macho.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_fixup_rpath_macho.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_forward_output_variable.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_forward_output_variable.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_function_arguments.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_function_arguments.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_get_cmake_vars.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_get_cmake_vars.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_make_python_less_embedded.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_make_python_less_embedded.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_prettify_command_line.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_prettify_command_line.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/cmake/z_vcpkg_setup_pkgconfig_path.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\cmake\z_vcpkg_setup_pkgconfig_path.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/detect_compiler/CMakeLists.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\detect_compiler\CMakeLists.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/detect_compiler/portfile.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\detect_compiler\portfile.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/detect_compiler/vcpkg.json
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\detect_compiler\vcpkg.json file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/get_cmake_vars/CMakeLists.txt
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\get_cmake_vars\CMakeLists.txt file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/posh-vcpkg/posh-vcpkg.psd1
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\posh-vcpkg\posh-vcpkg.psd1 file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/posh-vcpkg/posh-vcpkg.psm1
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\posh-vcpkg\posh-vcpkg.psm1 file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/templates/portfile.in.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\templates\portfile.in.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/templates/vcpkg.json.in
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\templates\vcpkg.json.in file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/android.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\android.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/freebsd.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\freebsd.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/ios.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\ios.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/mingw.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\mingw.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/openbsd.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\openbsd.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/osx.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\osx.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/uwp.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\uwp.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/windows.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\windows.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/scripts/toolchains/xbox.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\scripts\toolchains\xbox.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/arm-neon-android.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\arm-neon-android.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/arm64-android.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\arm64-android.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/arm64-osx.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\arm64-osx.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/arm64-uwp.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\arm64-uwp.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/arm64-windows-static-md.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\arm64-windows-static-md.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/arm64-windows.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\arm64-windows.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-android.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-android.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-osx.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-osx.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-uwp.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-uwp.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-windows-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-windows-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-windows-static-md.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-windows-static-md.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-windows-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-windows-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x64-windows.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x64-windows.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/x86-windows.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\x86-windows.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-android.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-android.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-ios.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-ios.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-mingw-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-mingw-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-mingw-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-mingw-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-uwp-static-md.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-uwp-static-md.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-uwp.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-uwp.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-windows-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-windows-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm-windows.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm-windows.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-freebsd.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-freebsd.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-ios-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-ios-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-ios-simulator-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-ios-simulator-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-ios-simulator.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-ios-simulator.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-ios.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-ios.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-linux-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-linux-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-mingw-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-mingw-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-mingw-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-mingw-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-osx-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-osx-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-osx-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-osx-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-uwp-static-md.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-uwp-static-md.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-visionos.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-visionos.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-windows-static-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-windows-static-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64-windows-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64-windows-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/arm64ec-windows.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\arm64ec-windows.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/armv6-android.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\armv6-android.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/loongarch32-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\loongarch32-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/loongarch32-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\loongarch32-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/loongarch64-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\loongarch64-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/loongarch64-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\loongarch64-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/mips64-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\mips64-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/ppc64le-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\ppc64le-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/ppc64le-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\ppc64le-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/riscv32-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\riscv32-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/riscv32-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\riscv32-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/riscv64-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\riscv64-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/riscv64-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\riscv64-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/s390x-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\s390x-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/s390x-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\s390x-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/wasm32-emscripten.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\wasm32-emscripten.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-freebsd.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-freebsd.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-ios.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-ios.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-linux-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-linux-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-linux-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-linux-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-mingw-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-mingw-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-mingw-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-mingw-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-openbsd.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-openbsd.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-osx-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-osx-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-osx-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-osx-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-uwp-static-md.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-uwp-static-md.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-windows-static-md-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-windows-static-md-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-windows-static-release.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-windows-static-release.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-xbox-scarlett-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-xbox-scarlett-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-xbox-scarlett.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-xbox-scarlett.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-xbox-xboxone-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-xbox-xboxone-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x64-xbox-xboxone.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x64-xbox-xboxone.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-android.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-android.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-freebsd.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-freebsd.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-ios.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-ios.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-linux.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-linux.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-mingw-dynamic.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-mingw-dynamic.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-mingw-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-mingw-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-uwp-static-md.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-uwp-static-md.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-uwp.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-uwp.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-windows-static-md.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-windows-static-md.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-windows-static.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-windows-static.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Processing file /Contents/VC/vcpkg/triplets/community/x86-windows-v120.cmake
+[35b8:000c][2026-12-29T19:31:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\vcpkg\triplets\community\x86-windows-v120.cmake file deleted.
+[35b8:000c][2026-12-29T19:31:05] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:05] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:05] Package executed successfully. Return code: 0

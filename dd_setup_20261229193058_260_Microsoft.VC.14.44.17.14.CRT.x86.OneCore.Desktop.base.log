@@ -1,0 +1,106 @@
+[35b8:000c][2026-12-29T19:33:08] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/Auxiliary/Microsoft.VC.Paths.x86.OneCore.props
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\Auxiliary\Microsoft.VC.Paths.x86.OneCore.props file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/diaguids.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\diaguids.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/exe_initialize_mta.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\exe_initialize_mta.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/iso_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\iso_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/legacy_stdio_definitions.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\legacy_stdio_definitions.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/legacy_stdio_wide_specifiers.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\legacy_stdio_wide_specifiers.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/legacy_x86_flt_exceptions.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\legacy_x86_flt_exceptions.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcmt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcmt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcmt.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcmt.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcmtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcmtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcmtd.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcmtd.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrt.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrt.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrt1.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrt1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrt1.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrt1.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrtd.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrtd.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrtd0.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrtd0.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrtd0.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrtd0.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrtd1.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrtd1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libconcrtd1.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libconcrtd1.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmt.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmt.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmt1.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmt1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmt1.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmt1.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmtd.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmtd.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmtd0.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmtd0.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmtd0.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmtd0.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmtd1.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmtd1.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libcpmtd1.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libcpmtd1.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libvcruntime.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libvcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libvcruntime.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libvcruntime.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libvcruntimed.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libvcruntimed.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/libvcruntimed.i386.onecore.pdb
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\libvcruntimed.i386.onecore.pdb file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/msdia140.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\msdia140.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/msvcprt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\msvcprt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/msvcprtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\msvcprtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/msvcrt.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\msvcrt.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/msvcrtd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\msvcrtd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/oldnames.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\oldnames.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/pgocr.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\pgocr.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/pgocrk.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\pgocrk.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/pgort.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\pgort.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/pgosweepsysapi.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\pgosweepsysapi.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/vccorlib.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\vccorlib.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/vccorlibd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\vccorlibd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/vcomp.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\vcomp.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/vcompd.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\vcompd.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/vcruntime.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\vcruntime.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/onecore/x86/vcruntimed.lib
+[35b8:000c][2026-12-29T19:33:08] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\onecore\x86\vcruntimed.lib file deleted.
+[35b8:000c][2026-12-29T19:33:08] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:08] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:08] Package executed successfully. Return code: 0

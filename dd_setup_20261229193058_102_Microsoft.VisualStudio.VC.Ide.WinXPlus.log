@@ -1,0 +1,48 @@
+[35b8:000c][2026-12-29T19:31:21] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/VCGraphicsWizard.dll
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\VCGraphicsWizard.dll file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/mreCone.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\mreCone.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/mreCube.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\mreCube.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/mreCylinder.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\mreCylinder.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/mreDisc.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\mreDisc.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/mrePlane.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\mrePlane.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/mreSphere.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\mreSphere.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/mreTeapot.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\mreTeapot.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/shaderLambert.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\shaderLambert.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/shaderOthers.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\shaderOthers.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/shaderPhong.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\shaderPhong.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Assets/Images/shaderUnlit.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Assets\Images\shaderUnlit.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.bmp
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.bmp file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.dds
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.dds file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.dgsl
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.dgsl file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.obj
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.obj file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.gif
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.gif file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.jpg
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.jpg file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.png
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.png file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.tga
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.tga file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/TemplateDefaults/defaultfile.tif
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\TemplateDefaults\defaultfile.tif file deleted.
+[35b8:000c][2026-12-29T19:31:21] Processing file /Contents/Common7/IDE/Extensions/Microsoft/VsGraphics/Templates/addnewitems.vsdir
+[35b8:000c][2026-12-29T19:31:21] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\Extensions\Microsoft\VsGraphics\Templates\addnewitems.vsdir file deleted.
+[35b8:000c][2026-12-29T19:31:21] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:21] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:21] Package executed successfully. Return code: 0

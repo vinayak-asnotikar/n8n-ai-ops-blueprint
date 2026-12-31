@@ -1,0 +1,6 @@
+[35b8:000c][2026-12-29T19:31:08] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:08] Warning: Microsoft.VisualStudio.ProjectSystem.Full package has no files per the cached manifest.
+[35b8:000c][2026-12-29T19:31:08] Uninstalling ProgId: VisualStudio.shproj.[InstanceId]
+[35b8:000c][2026-12-29T19:31:08] Uninstalling file association: .shproj
+[35b8:000c][2026-12-29T19:31:08] RegistrationPath: Software\Microsoft\VisualStudio_0eeb36e3\Capabilities\FileAssociations
+[35b8:000c][2026-12-29T19:31:08] Package executed successfully. Return code: 0

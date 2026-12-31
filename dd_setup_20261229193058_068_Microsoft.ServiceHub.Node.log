@@ -1,0 +1,16 @@
+[35b8:000c][2026-12-29T19:31:17] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/PrivateAssemblies/jsonRpc.all.v2.js
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\jsonRpc.all.v2.js file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/PrivateAssemblies/serviceHub.all.v2.js
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PrivateAssemblies\serviceHub.all.v2.js file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/ServiceHub/Hosts/ServiceHub.Host.Node.x86/hubHost.all.js
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\ServiceHub\Hosts\ServiceHub.Host.Node.x86\hubHost.all.js file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/ServiceHub/Hosts/ServiceHub.Host.Node.x86/node.x86.servicehub.host.json
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\ServiceHub\Hosts\ServiceHub.Host.Node.x86\node.x86.servicehub.host.json file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/ServiceHub/Hosts/ServiceHub.Host.Node.x86/package.json
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\ServiceHub\Hosts\ServiceHub.Host.Node.x86\package.json file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/ServiceHub/Services/ReadMe.txt
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\ServiceHub\Services\ReadMe.txt file deleted.
+[35b8:000c][2026-12-29T19:31:17] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:17] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:17] Package executed successfully. Return code: 0

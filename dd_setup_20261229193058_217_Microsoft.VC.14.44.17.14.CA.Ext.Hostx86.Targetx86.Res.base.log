@@ -1,0 +1,18 @@
+[35b8:000c][2026-12-29T19:33:05] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:05] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/HostX86/x86/1033/CppCoreCheckui.dll
+[35b8:000c][2026-12-29T19:33:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\1033\CppCoreCheckui.dll file deleted.
+[35b8:000c][2026-12-29T19:33:05] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/HostX86/x86/1033/ConcurrencyCheckui.dll
+[35b8:000c][2026-12-29T19:33:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\1033\ConcurrencyCheckui.dll file deleted.
+[35b8:000c][2026-12-29T19:33:05] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/HostX86/x86/1033/EnumIndexui.dll
+[35b8:000c][2026-12-29T19:33:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\1033\EnumIndexui.dll file deleted.
+[35b8:000c][2026-12-29T19:33:05] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/HostX86/x86/1033/Espxengineui.dll
+[35b8:000c][2026-12-29T19:33:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\1033\Espxengineui.dll file deleted.
+[35b8:000c][2026-12-29T19:33:05] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/HostX86/x86/1033/HResultCheckui.dll
+[35b8:000c][2026-12-29T19:33:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\1033\HResultCheckui.dll file deleted.
+[35b8:000c][2026-12-29T19:33:05] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/HostX86/x86/1033/SecurityChecksui.dll
+[35b8:000c][2026-12-29T19:33:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\1033\SecurityChecksui.dll file deleted.
+[35b8:000c][2026-12-29T19:33:05] Processing file /Contents/VC/Tools/MSVC/14.44.35207/bin/HostX86/x86/1033/VariantClearui.dll
+[35b8:000c][2026-12-29T19:33:05] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\HostX86\x86\1033\VariantClearui.dll file deleted.
+[35b8:000c][2026-12-29T19:33:05] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:05] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:05] Package executed successfully. Return code: 0

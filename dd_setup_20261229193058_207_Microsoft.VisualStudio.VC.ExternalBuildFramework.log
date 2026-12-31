@@ -1,0 +1,26 @@
+[35b8:000c][2026-12-29T19:31:31] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.Impl.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.Impl.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.VS.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.VS.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.TestContracts.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.TestContracts.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.VS.pkgdef
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.VS.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/TestExplorer/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\TestExplorer\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/TestExplorer/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.TestProvider.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\TestExplorer\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.TestProvider.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/TestExplorer/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\TestExplorer\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/EBF/TestExplorer/Newtonsoft.Json.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\EBF\TestExplorer\Newtonsoft.Json.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/TestWindow/Extensions/Microsoft.VisualStudio.Workspace.ExternalBuildFramework.TestProvider.dll
+[35b8:000c][2026-12-29T19:31:31] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\TestWindow\Extensions\Microsoft.VisualStudio.Workspace.ExternalBuildFramework.TestProvider.dll file deleted.
+[35b8:000c][2026-12-29T19:31:31] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:31] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:31] Package executed successfully. Return code: 0

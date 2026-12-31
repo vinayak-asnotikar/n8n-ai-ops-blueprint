@@ -1,0 +1,6 @@
+[35b8:000c][2026-12-29T19:31:09] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:09] Processing file /Contents/Common7/IDE/PublicAssemblies/Microsoft.mshtml.dll
+[35b8:000c][2026-12-29T19:31:09] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\PublicAssemblies\Microsoft.mshtml.dll file deleted.
+[35b8:000c][2026-12-29T19:31:09] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:09] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:09] Package executed successfully. Return code: 0

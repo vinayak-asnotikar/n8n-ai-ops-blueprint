@@ -1,0 +1,12 @@
+[35b8:000c][2026-12-29T19:33:10] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Auxiliary/Build/Microsoft.VCToolsVersion.default.props
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\Microsoft.VCToolsVersion.default.props file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Auxiliary/Build/Microsoft.VCToolsVersion.default.txt
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\Microsoft.VCToolsVersion.default.txt file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/VC/Auxiliary/Build/vcvarsall.bat
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Auxiliary\Build\vcvarsall.bat file deleted.
+[35b8:000c][2026-12-29T19:33:10] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/VC/vc.tools.core.pkgdef
+[35b8:000c][2026-12-29T19:33:10] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\VC\vc.tools.core.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:33:10] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:10] Package executed successfully. Return code: 0

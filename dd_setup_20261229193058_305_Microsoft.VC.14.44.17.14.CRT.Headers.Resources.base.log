@@ -1,0 +1,68 @@
+[35b8:000c][2026-12-29T19:33:12] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/array.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\array.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/atomic.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\atomic.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/bitset.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\bitset.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/complex.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\complex.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/condition_variable.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\condition_variable.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/deque.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\deque.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/exception.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\exception.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/forward_list.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\forward_list.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/functional.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\functional.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/future.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\future.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/initializer_list.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\initializer_list.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/ios.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\ios.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/istream.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\istream.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/iterator.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\iterator.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/list.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\list.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/locale.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\locale.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/memory.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\memory.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/mutex.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\mutex.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/new.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\new.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/ostream.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\ostream.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/queue.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\queue.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/regex.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\regex.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/scoped_allocator.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\scoped_allocator.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/sstream.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\sstream.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/stack.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\stack.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/system_error.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\system_error.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/thread.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\thread.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/tuple.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\tuple.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/utility.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\utility.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/valarray.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\valarray.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/string.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\string.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Processing file /Contents/VC/Tools/MSVC/14.44.35207/include/en-US/xutility.xml
+[35b8:000c][2026-12-29T19:33:12] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\include\en-US\xutility.xml file deleted.
+[35b8:000c][2026-12-29T19:33:12] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:12] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:33:12] Package executed successfully. Return code: 0

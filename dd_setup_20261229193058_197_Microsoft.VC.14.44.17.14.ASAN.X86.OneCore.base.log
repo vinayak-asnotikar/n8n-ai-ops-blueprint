@@ -1,0 +1,58 @@
+[35b8:000c][2026-12-29T19:31:28] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.asan_dbg_dynamic-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.asan_dbg_dynamic-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.asan_dynamic-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.asan_dynamic-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.asan_dynamic_runtime_thunk-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.asan_dynamic_runtime_thunk-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.asan_static_runtime_thunk-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.asan_static_runtime_thunk-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.builtins-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.builtins-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_MD-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_MD-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_MDd-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_MDd-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_MT-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_MT-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_MTd-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_MTd-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_no_main_MD-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_no_main_MD-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_no_main_MDd-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_no_main_MDd-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_no_main_MT-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_no_main_MT-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.fuzzer_no_main_MTd-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.fuzzer_no_main_MTd-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.profile-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.profile-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.stats-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.stats-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.stats_client-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.stats_client-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.ubsan_standalone-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.ubsan_standalone-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/clang_rt.ubsan_standalone_cxx-i386.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\clang_rt.ubsan_standalone_cxx-i386.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/libsancov.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\libsancov.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/libsancovd.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\libsancovd.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/libvcasan.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\libvcasan.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/libvcasand.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\libvcasand.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/sancov.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\sancov.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/sancovd.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\sancovd.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/stl_asan.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\stl_asan.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/vcasan.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\vcasan.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Processing file /Contents/VC/Tools/MSVC/14.44.35207/lib/x86/onecore/vcasand.lib
+[35b8:000c][2026-12-29T19:31:28] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\lib\x86\onecore\vcasand.lib file deleted.
+[35b8:000c][2026-12-29T19:31:28] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:28] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:28] Package executed successfully. Return code: 0

@@ -1,0 +1,14 @@
+[35b8:000c][2026-12-29T19:31:17] Using cached package manifest as the embedded manifest
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Architecture Tools/GraphProviderPackage/Microsoft.VisualStudio.Progression.Interfaces.dll
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Architecture Tools\GraphProviderPackage\Microsoft.VisualStudio.Progression.Interfaces.dll file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Architecture Tools/GraphProviderPackage/GraphProviderPackage.pkgdef
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Architecture Tools\GraphProviderPackage\GraphProviderPackage.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Architecture Tools/GraphProviderPackage/Microsoft.VisualStudio.GraphProviderPackage.pkgdef
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Architecture Tools\GraphProviderPackage\Microsoft.VisualStudio.GraphProviderPackage.pkgdef file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Architecture Tools/GraphProviderPackage/extension.vsixmanifest
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Architecture Tools\GraphProviderPackage\extension.vsixmanifest file deleted.
+[35b8:000c][2026-12-29T19:31:17] Processing file /Contents/Common7/IDE/CommonExtensions/Microsoft/Architecture Tools/GraphProviderPackage/Microsoft.VisualStudio.GraphProviderPackage.dll
+[35b8:000c][2026-12-29T19:31:17] C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\Common7\IDE\CommonExtensions\Microsoft\Architecture Tools\GraphProviderPackage\Microsoft.VisualStudio.GraphProviderPackage.dll file deleted.
+[35b8:000c][2026-12-29T19:31:17] Started: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:17] Completed: Deleting empty directories
+[35b8:000c][2026-12-29T19:31:17] Package executed successfully. Return code: 0
